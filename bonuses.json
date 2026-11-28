@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-27T22:24:05.286542Z",
+  "lastUpdated": "2026-11-28T21:26:26.385041Z",
   "bonuses": [
     {
       "bank": "amex",
@@ -12,10 +12,10 @@
       "bonusRatio": "1:1.3",
       "expiresDate": "2026-11-30",
       "startDate": "2026-11-02",
-      "notes": "1,000 Amex points = 1,300 Virgin Atlantic points",
+      "notes": "1,000 Amex → 1,300 Flying Club points. Max 999,999 Flying Club miles including bonus.",
       "sourceUrl": "https://awardwallet.com/news/amex-membership-rewards/virgin-atlantic-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-11-27",
+      "lastConfirmed": "2026-11-28",
       "id": 1
     },
     {
@@ -29,10 +29,10 @@
       "bonusRatio": "1:1.35",
       "expiresDate": "2026-12-10",
       "startDate": "2026-10-20",
-      "notes": "1,000 Amex points = 1,350 Marriott points",
+      "notes": "1,000 Amex → 1,350 Marriott points",
       "sourceUrl": "https://upgradedpoints.com/news/current-credit-card-transfer-bonuses/",
       "method": "auto",
-      "lastConfirmed": "2026-11-27",
+      "lastConfirmed": "2026-11-28",
       "id": 2
     },
     {
@@ -46,10 +46,10 @@
       "bonusRatio": "1:1.1",
       "expiresDate": "2026-12-16",
       "startDate": "2026-11-16",
-      "notes": "1,000 Amex points = 1,100 Avianca LifeMiles points",
+      "notes": "1,000 Amex → 1,100 LifeMiles points",
       "sourceUrl": "https://frequentmiler.com/current-point-transfer-bonuses/",
       "method": "auto",
-      "lastConfirmed": "2026-11-27",
+      "lastConfirmed": "2026-11-28",
       "id": 3
     },
     {
@@ -63,10 +63,10 @@
       "bonusRatio": "1:1.2",
       "expiresDate": "2026-11-30",
       "startDate": "2026-11-01",
-      "notes": "No registration, no cap. Transfers instant.",
+      "notes": "No registration or cap. Bonus posts instantly with standard rewards.",
       "sourceUrl": "https://onemileatatime.com/deals/capital-one-flying-blue-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-11-27",
+      "lastConfirmed": "2026-11-28",
       "id": 4
     },
     {
@@ -80,10 +80,10 @@
       "bonusRatio": "4:3.9",
       "expiresDate": "2026-12-01",
       "startDate": "2026-11-02",
-      "notes": "New transfer partner launched Nov 2, 2026 with launch bonus.",
+      "notes": "New partner launched Nov 2, 2026. Effective rate becomes 10:9.75 with bonus.",
       "sourceUrl": "https://awardwallet.com/news/capital-one-rewards/copa-connectmiles-transfer-partner/",
       "method": "auto",
-      "lastConfirmed": "2026-11-27",
+      "lastConfirmed": "2026-11-28",
       "id": 5
     },
     {
@@ -97,10 +97,10 @@
       "bonusRatio": "1:1.15",
       "expiresDate": "2026-12-14",
       "startDate": "2026-11-15",
-      "notes": "First bonus for Qatar partner. No registration required.",
+      "notes": "First bonus ever on this route. Minimum 1,000 mile transfer increments.",
       "sourceUrl": "https://onemileatatime.com/deals/qatar-airways-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-11-27",
+      "lastConfirmed": "2026-11-28",
       "id": 6
     },
     {
@@ -114,10 +114,10 @@
       "bonusRatio": "1:1.3",
       "expiresDate": "2026-12-01",
       "startDate": "2026-11-01",
-      "notes": "30% bonus expires Dec 1, 2026. Part of Avios bonus across BA, Iberia, Aer Lingus.",
+      "notes": "Transfer 1,000 Chase points to earn 1,300 Aer Lingus Avios",
       "sourceUrl": "https://roame.travel/guides/points-transfer-bonuses",
       "method": "auto",
-      "lastConfirmed": "2026-11-27",
+      "lastConfirmed": "2026-11-28",
       "id": 7
     },
     {
@@ -131,10 +131,10 @@
       "bonusRatio": "1:1.3",
       "expiresDate": "2026-12-01",
       "startDate": "2026-11-01",
-      "notes": "30% bonus expires Dec 1, 2026. Avios program.",
+      "notes": "Transfer 1,000 Chase points to earn 1,300 British Airways Avios",
       "sourceUrl": "https://roame.travel/guides/points-transfer-bonuses",
       "method": "auto",
-      "lastConfirmed": "2026-11-27",
+      "lastConfirmed": "2026-11-28",
       "id": 8
     },
     {
@@ -148,10 +148,10 @@
       "bonusRatio": "1:1.3",
       "expiresDate": "2026-12-01",
       "startDate": "2026-11-01",
-      "notes": "30% bonus expires Dec 1, 2026. Avios program.",
+      "notes": "Transfer 1,000 Chase points to earn 1,300 Iberia Avios",
       "sourceUrl": "https://roame.travel/guides/points-transfer-bonuses",
       "method": "auto",
-      "lastConfirmed": "2026-11-27",
+      "lastConfirmed": "2026-11-28",
       "id": 9
     },
     {
@@ -165,10 +165,10 @@
       "bonusRatio": "1:1.8",
       "expiresDate": "2026-12-03",
       "startDate": "2026-11-01",
-      "notes": "80% bonus through Dec 3, 2026. Highest current Chase bonus.",
+      "notes": "Transfer 1,000 Chase points to earn 1,800 IHG One Rewards points",
       "sourceUrl": "https://roame.travel/guides/points-transfer-bonuses",
       "method": "auto",
-      "lastConfirmed": "2026-11-27",
+      "lastConfirmed": "2026-11-28",
       "id": 10
     },
     {
@@ -182,10 +182,10 @@
       "bonusRatio": "1:1.3",
       "expiresDate": "2026-12-03",
       "startDate": "2026-11-01",
-      "notes": "30% bonus expires Dec 3, 2026.",
+      "notes": "Transfer 1,000 Chase points to earn 1,300 Wyndham Rewards points",
       "sourceUrl": "https://roame.travel/guides/points-transfer-bonuses",
       "method": "auto",
-      "lastConfirmed": "2026-11-27",
+      "lastConfirmed": "2026-11-28",
       "id": 11
     },
     {
@@ -199,10 +199,10 @@
       "bonusRatio": "1:1.4",
       "expiresDate": "2026-12-30",
       "startDate": "2026-11-16",
-      "notes": "40% bonus from Nov 16 through Dec 30, 2026.",
+      "notes": "Transfer 1,000 Chase points to earn 1,400 Virgin Atlantic points",
       "sourceUrl": "https://roame.travel/guides/points-transfer-bonuses",
       "method": "auto",
-      "lastConfirmed": "2026-11-27",
+      "lastConfirmed": "2026-11-28",
       "id": 12
     },
     {
@@ -216,10 +216,10 @@
       "bonusRatio": "1:1.4",
       "expiresDate": "2026-11-30",
       "startDate": "2026-11-01",
-      "notes": "Bonus credited by Turkish Airlines after campaign ends. Up to 50,000 bonus miles max.",
+      "notes": "Bonus capped at 50,000 bonus miles. Bonus posts after Nov 30, not immediately. Offered by Turkish Airlines, not Citi.",
       "sourceUrl": "https://frequentmiler.com/40-percent-transfer-bonus-citi-thankyou-turkish-milesandsmiles/",
       "method": "auto",
-      "lastConfirmed": "2026-11-27",
+      "lastConfirmed": "2026-11-28",
       "id": 13
     },
     {
@@ -267,10 +267,10 @@
       "bonusRatio": "1.5:1.4",
       "expiresDate": "2026-11-30",
       "startDate": "2026-11-26",
-      "notes": "Member/Gold 40%, Platinum 50%, Diamond 55%. Bonus ends 11:59 PM ET Nov 30, 2026.",
-      "sourceUrl": "https://crazy4points.com/alerts/rove-adds-limited-time-40-to-55-percent-transfer-bonus-to-5-partners-nov-30-2026",
+      "notes": "Member/Gold 40%, Platinum 50%, Diamond 55%. Base ratio 1.5:1. Expires 11:59 PM ET.",
+      "sourceUrl": "https://www.rove.com/blog/rove-black-friday",
       "method": "auto",
-      "lastConfirmed": "2026-11-27",
+      "lastConfirmed": "2026-11-28",
       "id": 16
     },
     {
@@ -284,10 +284,10 @@
       "bonusRatio": "1:1.4",
       "expiresDate": "2026-11-30",
       "startDate": "2026-11-26",
-      "notes": "Member/Gold 40%, Platinum 50%, Diamond 55%. Bonus ends 11:59 PM ET Nov 30, 2026.",
-      "sourceUrl": "https://crazy4points.com/alerts/rove-adds-limited-time-40-to-55-percent-transfer-bonus-to-5-partners-nov-30-2026",
+      "notes": "Member/Gold 40%, Platinum 50%, Diamond 55%. Expires 11:59 PM ET.",
+      "sourceUrl": "https://www.rove.com/blog/rove-black-friday",
       "method": "auto",
-      "lastConfirmed": "2026-11-27",
+      "lastConfirmed": "2026-11-28",
       "id": 17
     },
     {
@@ -301,10 +301,10 @@
       "bonusRatio": "1:1.4",
       "expiresDate": "2026-11-30",
       "startDate": "2026-11-26",
-      "notes": "Member/Gold 40%, Platinum 50%, Diamond 55%. Bonus ends 11:59 PM ET Nov 30, 2026.",
-      "sourceUrl": "https://crazy4points.com/alerts/rove-adds-limited-time-40-to-55-percent-transfer-bonus-to-5-partners-nov-30-2026",
+      "notes": "Member/Gold 40%, Platinum 50%, Diamond 55%. Expires 11:59 PM ET.",
+      "sourceUrl": "https://www.rove.com/blog/rove-black-friday",
       "method": "auto",
-      "lastConfirmed": "2026-11-27",
+      "lastConfirmed": "2026-11-28",
       "id": 18
     },
     {
@@ -318,10 +318,10 @@
       "bonusRatio": "1:1.4",
       "expiresDate": "2026-11-30",
       "startDate": "2026-11-26",
-      "notes": "Member/Gold 40%, Platinum 50%, Diamond 55%. Bonus ends 11:59 PM ET Nov 30, 2026.",
-      "sourceUrl": "https://crazy4points.com/alerts/rove-adds-limited-time-40-to-55-percent-transfer-bonus-to-5-partners-nov-30-2026",
+      "notes": "Member/Gold 40%, Platinum 50%, Diamond 55%. Expires 11:59 PM ET.",
+      "sourceUrl": "https://www.rove.com/blog/rove-black-friday",
       "method": "auto",
-      "lastConfirmed": "2026-11-27",
+      "lastConfirmed": "2026-11-28",
       "id": 19
     },
     {
@@ -335,10 +335,10 @@
       "bonusRatio": "1:1.4",
       "expiresDate": "2026-11-30",
       "startDate": "2026-11-26",
-      "notes": "Member/Gold 40%, Platinum 50%, Diamond 55%. Bonus ends 11:59 PM ET Nov 30, 2026.",
-      "sourceUrl": "https://crazy4points.com/alerts/rove-adds-limited-time-40-to-55-percent-transfer-bonus-to-5-partners-nov-30-2026",
+      "notes": "Member/Gold 40%, Platinum 50%, Diamond 55%. Expires 11:59 PM ET.",
+      "sourceUrl": "https://www.rove.com/blog/rove-black-friday",
       "method": "auto",
-      "lastConfirmed": "2026-11-27",
+      "lastConfirmed": "2026-11-28",
       "id": 20
     }
   ],
@@ -586,37 +586,37 @@
     ],
     "bankStatus": {
       "amex": {
-        "checked": "2026-11-27T22:24:05.286542Z",
+        "checked": "2026-11-28T21:26:26.385041Z",
         "ok": true,
         "found": 3,
         "live": 3
       },
       "bilt": {
-        "checked": "2026-11-27T22:24:05.286542Z",
+        "checked": "2026-11-28T21:26:26.385041Z",
         "ok": true,
         "found": 0,
         "live": 0
       },
       "capital-one": {
-        "checked": "2026-11-27T22:24:05.286542Z",
+        "checked": "2026-11-28T21:26:26.385041Z",
         "ok": true,
         "found": 3,
         "live": 3
       },
       "chase": {
-        "checked": "2026-11-27T22:24:05.286542Z",
+        "checked": "2026-11-28T21:26:26.385041Z",
         "ok": true,
         "found": 6,
         "live": 6
       },
       "citi": {
-        "checked": "2026-11-27T22:24:05.286542Z",
+        "checked": "2026-11-28T21:26:26.385041Z",
         "ok": true,
         "found": 1,
         "live": 3
       },
       "rove": {
-        "checked": "2026-11-27T22:24:05.286542Z",
+        "checked": "2026-11-28T21:26:26.385041Z",
         "ok": true,
         "found": 5,
         "live": 5
