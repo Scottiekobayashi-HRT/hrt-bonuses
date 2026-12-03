@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T12:01:36.283627Z",
+  "lastUpdated": "2026-12-03T16:07:46.597973Z",
   "bonuses": [
     {
       "bank": "amex",
@@ -12,11 +12,28 @@
       "bonusRatio": "1:1.35",
       "expiresDate": "2026-12-10",
       "startDate": "2026-10-20",
-      "notes": "Transfer bonus ends Dec 10, 2026",
-      "sourceUrl": "https://upgradedpoints.com/news/amex-marriott-bonvoy-transfer-bonus/",
+      "notes": "Standard ratio 1:1 becomes 1:1.35 with bonus. Points are irreversible.",
+      "sourceUrl": "https://awardtravelfinder.com/transfer-bonuses/amex-membership-rewards",
       "method": "auto",
-      "lastConfirmed": "2026-12-02",
+      "lastConfirmed": "2026-12-03",
       "id": 1
+    },
+    {
+      "bank": "amex",
+      "bankName": "American Express",
+      "partner": "Accor Live Limitless",
+      "partnerType": "hotel",
+      "partnerIcon": "🏨",
+      "bonusPct": 40,
+      "transferRatio": "3:1",
+      "bonusRatio": "3:1.4",
+      "expiresDate": "2026-12-13",
+      "startDate": "2026-12-03",
+      "notes": "UK Amex only. Standard 3:1 becomes 3:1.4 with bonus. Min 300 points, max 999,900 per transfer.",
+      "sourceUrl": "https://www.headforpoints.com/2026/12/01/40-bonus-on-amex-membership-rewards-transfers-to-all-accor/",
+      "method": "auto",
+      "lastConfirmed": "2026-12-03",
+      "id": 2
     },
     {
       "bank": "amex",
@@ -29,11 +46,11 @@
       "bonusRatio": "1:1.1",
       "expiresDate": "2026-12-16",
       "startDate": "2026-11-16",
-      "notes": "Transfer bonus ends Dec 16, 2026",
-      "sourceUrl": "https://onemileatatime.com/deals/amex-avianca-lifemiles-transfer-bonus/",
+      "notes": "Standard ratio 1:1 becomes 1:1.1 with bonus. Transfers in 1,000 point increments.",
+      "sourceUrl": "https://awardtravelfinder.com/transfer-bonuses/amex-membership-rewards",
       "method": "auto",
-      "lastConfirmed": "2026-12-02",
-      "id": 2
+      "lastConfirmed": "2026-12-03",
+      "id": 3
     },
     {
       "bank": "capital-one",
@@ -46,11 +63,11 @@
       "bonusRatio": "1:1.15",
       "expiresDate": "2026-12-14",
       "startDate": "2026-11-15",
-      "notes": "First Qatar Airways bonus. 1,000 miles = 1,150 Avios with bonus. Avios transfers 1:1 to multiple Avios partners.",
-      "sourceUrl": "https://upgradedpoints.com/news/capital-one-qatar-airways-transfer-bonus/",
+      "notes": "First bonus for this partner since Sep 2025. With bonus: 1,000 Capital One = 1,150 Avios",
+      "sourceUrl": "https://onemileatatime.com/deals/qatar-airways-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-02",
-      "id": 3
+      "lastConfirmed": "2026-12-03",
+      "id": 4
     },
     {
       "bank": "capital-one",
@@ -63,11 +80,11 @@
       "bonusRatio": "2:1.95",
       "expiresDate": "2026-12-31",
       "startDate": "2026-11-02",
-      "notes": "30% bonus extended through Dec 31, 2026 (originally Dec 1). 1,000 miles = 975 Copa miles with bonus.",
+      "notes": "Extends launch bonus through December 31. With bonus: 1,000 Capital One = 975 ConnectMiles",
       "sourceUrl": "https://upgradedpoints.com/news/capital-one-copa-airlines-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-02",
-      "id": 4
+      "lastConfirmed": "2026-12-03",
+      "id": 5
     },
     {
       "bank": "chase",
@@ -80,11 +97,11 @@
       "bonusRatio": "1:1.8",
       "expiresDate": "2026-12-03",
       "startDate": "2026-11-01",
-      "notes": "Minimum 1,000 points per transfer",
+      "notes": "Minimum 1,000 points. Expires 11:59 PM ET Dec 3, 2026.",
       "sourceUrl": "https://awardwallet.com/news/chase-ultimate-rewards/ihg-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-02",
-      "id": 5
+      "lastConfirmed": "2026-12-03",
+      "id": 6
     },
     {
       "bank": "chase",
@@ -97,11 +114,11 @@
       "bonusRatio": "1:1.3",
       "expiresDate": "2026-12-03",
       "startDate": "2026-11-01",
-      "notes": "Minimum 1,000 points per transfer",
-      "sourceUrl": "https://pointscrowd.com/blog/chase-ultimate-rewards-to-wyndham-transfer-bonus/",
+      "notes": "Minimum 1,000 points. Expires 11:59 PM ET Dec 3, 2026.",
+      "sourceUrl": "https://www.pointscrowd.com/blog/chase-ultimate-rewards-to-wyndham-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-02",
-      "id": 6
+      "lastConfirmed": "2026-12-03",
+      "id": 7
     },
     {
       "bank": "chase",
@@ -114,11 +131,11 @@
       "bonusRatio": "1:1.4",
       "expiresDate": "2026-12-30",
       "startDate": "2026-11-16",
-      "notes": "Instant transfers in 1,000-point increments",
+      "notes": "Minimum 1,000 points. Expires 11:59 PM ET Dec 30, 2026.",
       "sourceUrl": "https://onemileatatime.com/deals/chase-virgin-atlantic-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-02",
-      "id": 7
+      "lastConfirmed": "2026-12-03",
+      "id": 8
     },
     {
       "bank": "chase",
@@ -135,7 +152,7 @@
       "sourceUrl": "https://creditcards.chase.com/aircanada/earnandredeem",
       "method": "auto",
       "lastConfirmed": "2026-12-02",
-      "id": 8
+      "id": 9
     },
     {
       "bank": "citi",
@@ -152,7 +169,7 @@
       "sourceUrl": "https://www.uscreditcardguide.com/points-transfer-bonus-offers/",
       "method": "auto",
       "lastConfirmed": "2026-11-11",
-      "id": 9
+      "id": 10
     },
     {
       "bank": "citi",
@@ -169,7 +186,24 @@
       "sourceUrl": "https://mainlymiles.com/2026/11/18/kris-plus-8-bonus-citi-points-transfers/",
       "method": "auto",
       "lastConfirmed": "2026-11-18",
-      "id": 10
+      "id": 11
+    },
+    {
+      "bank": "rove",
+      "bankName": "Rove",
+      "partner": "Copa ConnectMiles",
+      "partnerType": "airline",
+      "partnerIcon": "✈️",
+      "bonusPct": 40,
+      "transferRatio": "1:1",
+      "bonusRatio": "1:1.4",
+      "expiresDate": "2026-12-31",
+      "startDate": "2026-11-26",
+      "notes": "Base 40% for Member/Gold; 50% for Platinum; 55% for Diamond status",
+      "sourceUrl": "https://frequentmiler.com/rove-black-friday-promos-up-to-55-transfer-bonuses-10x-loyalty-eligible-hotel-bookings-double-qualifying-miles-more/",
+      "method": "auto",
+      "lastConfirmed": "2026-12-03",
+      "id": 12
     }
   ],
   "recentlyExpired": [
@@ -448,13 +482,14 @@
   ],
   "meta": {
     "source": "HRT Auto-Updater v3.0",
-    "bonusCount": 10,
+    "bonusCount": 12,
     "expiredCount": 16,
     "banks": [
       "amex",
       "capital-one",
       "chase",
-      "citi"
+      "citi",
+      "rove"
     ],
     "banksTracked": [
       "amex",
@@ -466,40 +501,40 @@
     ],
     "bankStatus": {
       "amex": {
-        "checked": "2026-12-02T12:01:36.283627Z",
+        "checked": "2026-12-03T16:07:46.597973Z",
         "ok": true,
-        "found": 2,
-        "live": 2
+        "found": 3,
+        "live": 3
       },
       "bilt": {
-        "checked": "2026-12-02T12:01:36.283627Z",
+        "checked": "2026-12-03T16:07:46.597973Z",
         "ok": true,
         "found": 0,
         "live": 0
       },
       "capital-one": {
-        "checked": "2026-12-02T12:01:36.283627Z",
+        "checked": "2026-12-03T16:07:46.597973Z",
         "ok": true,
         "found": 2,
         "live": 2
       },
       "chase": {
-        "checked": "2026-12-02T12:01:36.283627Z",
+        "checked": "2026-12-03T16:07:46.597973Z",
         "ok": true,
-        "found": 4,
+        "found": 3,
         "live": 4
       },
       "citi": {
-        "checked": "2026-12-02T12:01:36.283627Z",
+        "checked": "2026-12-03T16:07:46.597973Z",
         "ok": true,
         "found": 0,
         "live": 2
       },
       "rove": {
-        "checked": "2026-12-02T12:01:36.283627Z",
+        "checked": "2026-12-03T16:07:46.597973Z",
         "ok": true,
-        "found": 0,
-        "live": 0
+        "found": 1,
+        "live": 1
       }
     }
   }
