@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T16:07:46.597973Z",
+  "lastUpdated": "2026-12-04T21:42:57.654026Z",
   "bonuses": [
     {
       "bank": "amex",
@@ -12,10 +12,10 @@
       "bonusRatio": "1:1.35",
       "expiresDate": "2026-12-10",
       "startDate": "2026-10-20",
-      "notes": "Standard ratio 1:1 becomes 1:1.35 with bonus. Points are irreversible.",
-      "sourceUrl": "https://awardtravelfinder.com/transfer-bonuses/amex-membership-rewards",
+      "notes": "Standard 1:1 ratio becomes 1:1.35 with 35% bonus",
+      "sourceUrl": "https://thepointsguy.com/loyalty-programs/current-transfer-bonuses",
       "method": "auto",
-      "lastConfirmed": "2026-12-03",
+      "lastConfirmed": "2026-12-04",
       "id": 1
     },
     {
@@ -46,10 +46,10 @@
       "bonusRatio": "1:1.1",
       "expiresDate": "2026-12-16",
       "startDate": "2026-11-16",
-      "notes": "Standard ratio 1:1 becomes 1:1.1 with bonus. Transfers in 1,000 point increments.",
-      "sourceUrl": "https://awardtravelfinder.com/transfer-bonuses/amex-membership-rewards",
+      "notes": "Standard 1:1 ratio becomes 1:1.1 with 10% bonus",
+      "sourceUrl": "https://thepointsguy.com/loyalty-programs/current-transfer-bonuses",
       "method": "auto",
-      "lastConfirmed": "2026-12-03",
+      "lastConfirmed": "2026-12-04",
       "id": 3
     },
     {
@@ -63,10 +63,10 @@
       "bonusRatio": "1:1.15",
       "expiresDate": "2026-12-14",
       "startDate": "2026-11-15",
-      "notes": "First bonus for this partner since Sep 2025. With bonus: 1,000 Capital One = 1,150 Avios",
-      "sourceUrl": "https://onemileatatime.com/deals/qatar-airways-transfer-bonus/",
+      "notes": "First Capital One transfer bonus to Qatar. With bonus: 1,000 Capital One miles = 1,150 Avios.",
+      "sourceUrl": "https://frequentmiler.com/15-transfer-bonus-to-qatar-privilege-club-from-capital-one-miles/",
       "method": "auto",
-      "lastConfirmed": "2026-12-03",
+      "lastConfirmed": "2026-12-04",
       "id": 4
     },
     {
@@ -80,12 +80,99 @@
       "bonusRatio": "2:1.95",
       "expiresDate": "2026-12-31",
       "startDate": "2026-11-02",
-      "notes": "Extends launch bonus through December 31. With bonus: 1,000 Capital One = 975 ConnectMiles",
+      "notes": "Bonus extended from Dec 1 to Dec 31. With bonus: 1,000 Capital One miles = 975 Copa miles. Min transfer 1,000 miles.",
       "sourceUrl": "https://upgradedpoints.com/news/capital-one-copa-airlines-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-03",
+      "lastConfirmed": "2026-12-04",
       "id": 5
     },
+    {
+      "bank": "chase",
+      "bankName": "Chase",
+      "partner": "Virgin Atlantic Flying Club",
+      "partnerType": "airline",
+      "partnerIcon": "✈️",
+      "bonusPct": 40,
+      "transferRatio": "1:1",
+      "bonusRatio": "1:1.4",
+      "expiresDate": "2026-12-30",
+      "startDate": "2026-11-16",
+      "notes": "Transfer 1,000 UR = 1,400 Virgin Atlantic points. Minimum transfer 1,000 points.",
+      "sourceUrl": "https://awardwallet.com/news/chase-ultimate-rewards/virgin-atlantic-transfer-bonus/",
+      "method": "auto",
+      "lastConfirmed": "2026-12-04",
+      "id": 6
+    },
+    {
+      "bank": "chase",
+      "bankName": "Chase",
+      "partner": "Air Canada Aeroplan",
+      "partnerType": "airline",
+      "partnerIcon": "✈️",
+      "bonusPct": 10,
+      "transferRatio": "1:1",
+      "bonusRatio": "1:1.1",
+      "expiresDate": "2026-12-31",
+      "startDate": "2026-12-02",
+      "notes": "Chase Aeroplan cardholders only, minimum 50k points, max 25k bonus/year",
+      "sourceUrl": "https://creditcards.chase.com/aircanada/earnandredeem",
+      "method": "auto",
+      "lastConfirmed": "2026-12-02",
+      "id": 7
+    },
+    {
+      "bank": "citi",
+      "bankName": "Citi",
+      "partner": "Avianca LifeMiles",
+      "partnerType": "airline",
+      "partnerIcon": "✈️",
+      "bonusPct": 25,
+      "transferRatio": "1:1",
+      "bonusRatio": "1:1.25",
+      "expiresDate": "2026-12-17",
+      "startDate": "2026-11-15",
+      "notes": "Bonus starts Nov 15; premium cards receive 1:1.25 ratio with bonus",
+      "sourceUrl": "https://www.uscreditcardguide.com/points-transfer-bonus-offers/",
+      "method": "auto",
+      "lastConfirmed": "2026-11-11",
+      "id": 8
+    },
+    {
+      "bank": "citi",
+      "bankName": "Citi",
+      "partner": "Kris+/KrisPay",
+      "partnerType": "airline",
+      "partnerIcon": "✈️",
+      "bonusPct": 8,
+      "transferRatio": "1:0.34",
+      "bonusRatio": "1:0.3672",
+      "expiresDate": "2027-02-25",
+      "startDate": "2026-11-18",
+      "notes": "Lower minimum: 10,000 ThankYou Points vs usual 25,000. Converts to KrisPay miles.",
+      "sourceUrl": "https://mainlymiles.com/2026/11/18/kris-plus-8-bonus-citi-points-transfers/",
+      "method": "auto",
+      "lastConfirmed": "2026-11-18",
+      "id": 9
+    },
+    {
+      "bank": "rove",
+      "bankName": "Rove",
+      "partner": "Copa ConnectMiles",
+      "partnerType": "airline",
+      "partnerIcon": "✈️",
+      "bonusPct": 40,
+      "transferRatio": "1:1",
+      "bonusRatio": "1:1.4",
+      "expiresDate": "2026-12-31",
+      "startDate": "2026-11-26",
+      "notes": "Up to 55% bonus for Platinum (50%) and Diamond (55%) Rove Status members",
+      "sourceUrl": "https://awardwallet.com/news/rove-miles/rove-transfer-bonus",
+      "method": "auto",
+      "lastConfirmed": "2026-12-04",
+      "id": 10
+    }
+  ],
+  "recentlyExpired": [
     {
       "bank": "chase",
       "bankName": "Chase",
@@ -120,93 +207,6 @@
       "lastConfirmed": "2026-12-03",
       "id": 7
     },
-    {
-      "bank": "chase",
-      "bankName": "Chase",
-      "partner": "Virgin Atlantic Flying Club",
-      "partnerType": "airline",
-      "partnerIcon": "✈️",
-      "bonusPct": 40,
-      "transferRatio": "1:1",
-      "bonusRatio": "1:1.4",
-      "expiresDate": "2026-12-30",
-      "startDate": "2026-11-16",
-      "notes": "Minimum 1,000 points. Expires 11:59 PM ET Dec 30, 2026.",
-      "sourceUrl": "https://onemileatatime.com/deals/chase-virgin-atlantic-transfer-bonus/",
-      "method": "auto",
-      "lastConfirmed": "2026-12-03",
-      "id": 8
-    },
-    {
-      "bank": "chase",
-      "bankName": "Chase",
-      "partner": "Air Canada Aeroplan",
-      "partnerType": "airline",
-      "partnerIcon": "✈️",
-      "bonusPct": 10,
-      "transferRatio": "1:1",
-      "bonusRatio": "1:1.1",
-      "expiresDate": "2026-12-31",
-      "startDate": "2026-12-02",
-      "notes": "Chase Aeroplan cardholders only, minimum 50k points, max 25k bonus/year",
-      "sourceUrl": "https://creditcards.chase.com/aircanada/earnandredeem",
-      "method": "auto",
-      "lastConfirmed": "2026-12-02",
-      "id": 9
-    },
-    {
-      "bank": "citi",
-      "bankName": "Citi",
-      "partner": "Avianca LifeMiles",
-      "partnerType": "airline",
-      "partnerIcon": "✈️",
-      "bonusPct": 25,
-      "transferRatio": "1:1",
-      "bonusRatio": "1:1.25",
-      "expiresDate": "2026-12-17",
-      "startDate": "2026-11-15",
-      "notes": "Bonus starts Nov 15; premium cards receive 1:1.25 ratio with bonus",
-      "sourceUrl": "https://www.uscreditcardguide.com/points-transfer-bonus-offers/",
-      "method": "auto",
-      "lastConfirmed": "2026-11-11",
-      "id": 10
-    },
-    {
-      "bank": "citi",
-      "bankName": "Citi",
-      "partner": "Kris+/KrisPay",
-      "partnerType": "airline",
-      "partnerIcon": "✈️",
-      "bonusPct": 8,
-      "transferRatio": "1:0.34",
-      "bonusRatio": "1:0.3672",
-      "expiresDate": "2027-02-25",
-      "startDate": "2026-11-18",
-      "notes": "Lower minimum: 10,000 ThankYou Points vs usual 25,000. Converts to KrisPay miles.",
-      "sourceUrl": "https://mainlymiles.com/2026/11/18/kris-plus-8-bonus-citi-points-transfers/",
-      "method": "auto",
-      "lastConfirmed": "2026-11-18",
-      "id": 11
-    },
-    {
-      "bank": "rove",
-      "bankName": "Rove",
-      "partner": "Copa ConnectMiles",
-      "partnerType": "airline",
-      "partnerIcon": "✈️",
-      "bonusPct": 40,
-      "transferRatio": "1:1",
-      "bonusRatio": "1:1.4",
-      "expiresDate": "2026-12-31",
-      "startDate": "2026-11-26",
-      "notes": "Base 40% for Member/Gold; 50% for Platinum; 55% for Diamond status",
-      "sourceUrl": "https://frequentmiler.com/rove-black-friday-promos-up-to-55-transfer-bonuses-10x-loyalty-eligible-hotel-bookings-double-qualifying-miles-more/",
-      "method": "auto",
-      "lastConfirmed": "2026-12-03",
-      "id": 12
-    }
-  ],
-  "recentlyExpired": [
     {
       "bank": "chase",
       "bankName": "Chase",
@@ -482,8 +482,8 @@
   ],
   "meta": {
     "source": "HRT Auto-Updater v3.0",
-    "bonusCount": 12,
-    "expiredCount": 16,
+    "bonusCount": 10,
+    "expiredCount": 18,
     "banks": [
       "amex",
       "capital-one",
@@ -501,37 +501,37 @@
     ],
     "bankStatus": {
       "amex": {
-        "checked": "2026-12-03T16:07:46.597973Z",
+        "checked": "2026-12-04T21:42:57.654026Z",
         "ok": true,
-        "found": 3,
+        "found": 2,
         "live": 3
       },
       "bilt": {
-        "checked": "2026-12-03T16:07:46.597973Z",
+        "checked": "2026-12-04T21:42:57.654026Z",
         "ok": true,
         "found": 0,
         "live": 0
       },
       "capital-one": {
-        "checked": "2026-12-03T16:07:46.597973Z",
+        "checked": "2026-12-04T21:42:57.654026Z",
         "ok": true,
         "found": 2,
         "live": 2
       },
       "chase": {
-        "checked": "2026-12-03T16:07:46.597973Z",
+        "checked": "2026-12-04T21:42:57.654026Z",
         "ok": true,
-        "found": 3,
-        "live": 4
+        "found": 1,
+        "live": 2
       },
       "citi": {
-        "checked": "2026-12-03T16:07:46.597973Z",
+        "checked": "2026-12-04T21:42:57.654026Z",
         "ok": true,
         "found": 0,
         "live": 2
       },
       "rove": {
-        "checked": "2026-12-03T16:07:46.597973Z",
+        "checked": "2026-12-04T21:42:57.654026Z",
         "ok": true,
         "found": 1,
         "live": 1
