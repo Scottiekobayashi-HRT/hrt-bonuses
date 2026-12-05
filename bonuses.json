@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T21:42:57.654026Z",
+  "lastUpdated": "2026-12-05T21:37:28.284245Z",
   "bonuses": [
     {
       "bank": "amex",
@@ -12,10 +12,10 @@
       "bonusRatio": "1:1.35",
       "expiresDate": "2026-12-10",
       "startDate": "2026-10-20",
-      "notes": "Standard 1:1 ratio becomes 1:1.35 with 35% bonus",
-      "sourceUrl": "https://thepointsguy.com/loyalty-programs/current-transfer-bonuses",
+      "notes": "Standard 1:1 transfer ratio to Marriott Bonvoy. 35% bonus elevates to 1:1.35.",
+      "sourceUrl": "https://frequentmiler.com/35-percent-transfer-bonus-american-express-membership-rewards-marriott-bonvoy/",
       "method": "auto",
-      "lastConfirmed": "2026-12-04",
+      "lastConfirmed": "2026-12-05",
       "id": 1
     },
     {
@@ -24,15 +24,15 @@
       "partner": "Accor Live Limitless",
       "partnerType": "hotel",
       "partnerIcon": "🏨",
-      "bonusPct": 40,
-      "transferRatio": "3:1",
-      "bonusRatio": "3:1.4",
+      "bonusPct": 30,
+      "transferRatio": "2:1",
+      "bonusRatio": "2:1.3",
       "expiresDate": "2026-12-13",
-      "startDate": "2026-12-03",
-      "notes": "UK Amex only. Standard 3:1 becomes 3:1.4 with bonus. Min 300 points, max 999,900 per transfer.",
-      "sourceUrl": "https://www.headforpoints.com/2026/12/01/40-bonus-on-amex-membership-rewards-transfers-to-all-accor/",
+      "startDate": "2026-11-30",
+      "notes": "30% Canada bonus (40% UK). Standard 2:1 ratio becomes 20:13 effective ratio with bonus.",
+      "sourceUrl": "https://princeoftravel.com/deals/amex-mr-accor-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-03",
+      "lastConfirmed": "2026-12-05",
       "id": 2
     },
     {
@@ -46,10 +46,10 @@
       "bonusRatio": "1:1.1",
       "expiresDate": "2026-12-16",
       "startDate": "2026-11-16",
-      "notes": "Standard 1:1 ratio becomes 1:1.1 with 10% bonus",
+      "notes": "10% bonus to Avianca LifeMiles. 1,000 Amex = 1,100 LifeMiles.",
       "sourceUrl": "https://thepointsguy.com/loyalty-programs/current-transfer-bonuses",
       "method": "auto",
-      "lastConfirmed": "2026-12-04",
+      "lastConfirmed": "2026-12-05",
       "id": 3
     },
     {
@@ -63,10 +63,10 @@
       "bonusRatio": "1:1.15",
       "expiresDate": "2026-12-14",
       "startDate": "2026-11-15",
-      "notes": "First Capital One transfer bonus to Qatar. With bonus: 1,000 Capital One miles = 1,150 Avios.",
-      "sourceUrl": "https://frequentmiler.com/15-transfer-bonus-to-qatar-privilege-club-from-capital-one-miles/",
+      "notes": "First-ever bonus to Qatar. 1,000 miles = 1,150 Avios with bonus.",
+      "sourceUrl": "https://upgradedpoints.com/news/capital-one-qatar-airways-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-04",
+      "lastConfirmed": "2026-12-05",
       "id": 4
     },
     {
@@ -80,10 +80,10 @@
       "bonusRatio": "2:1.95",
       "expiresDate": "2026-12-31",
       "startDate": "2026-11-02",
-      "notes": "Bonus extended from Dec 1 to Dec 31. With bonus: 1,000 Capital One miles = 975 Copa miles. Min transfer 1,000 miles.",
+      "notes": "30% bonus extended through Dec 31. 1,000 miles = 975 ConnectMiles with bonus.",
       "sourceUrl": "https://upgradedpoints.com/news/capital-one-copa-airlines-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-04",
+      "lastConfirmed": "2026-12-05",
       "id": 5
     },
     {
@@ -97,10 +97,10 @@
       "bonusRatio": "1:1.4",
       "expiresDate": "2026-12-30",
       "startDate": "2026-11-16",
-      "notes": "Transfer 1,000 UR = 1,400 Virgin Atlantic points. Minimum transfer 1,000 points.",
-      "sourceUrl": "https://awardwallet.com/news/chase-ultimate-rewards/virgin-atlantic-transfer-bonus/",
+      "notes": "1,000 UR = 1,400 Virgin points with bonus. Minimum transfer 1,000 points.",
+      "sourceUrl": "https://onemileatatime.com/deals/chase-virgin-atlantic-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-04",
+      "lastConfirmed": "2026-12-05",
       "id": 6
     },
     {
@@ -165,10 +165,10 @@
       "bonusRatio": "1:1.4",
       "expiresDate": "2026-12-31",
       "startDate": "2026-11-26",
-      "notes": "Up to 55% bonus for Platinum (50%) and Diamond (55%) Rove Status members",
+      "notes": "40% base bonus for Member/Gold; 50% for Platinum; 55% for Diamond status",
       "sourceUrl": "https://awardwallet.com/news/rove-miles/rove-transfer-bonus",
       "method": "auto",
-      "lastConfirmed": "2026-12-04",
+      "lastConfirmed": "2026-12-05",
       "id": 10
     }
   ],
@@ -501,37 +501,37 @@
     ],
     "bankStatus": {
       "amex": {
-        "checked": "2026-12-04T21:42:57.654026Z",
+        "checked": "2026-12-05T21:37:28.284245Z",
         "ok": true,
-        "found": 2,
+        "found": 3,
         "live": 3
       },
       "bilt": {
-        "checked": "2026-12-04T21:42:57.654026Z",
+        "checked": "2026-12-05T21:37:28.284245Z",
         "ok": true,
         "found": 0,
         "live": 0
       },
       "capital-one": {
-        "checked": "2026-12-04T21:42:57.654026Z",
+        "checked": "2026-12-05T21:37:28.284245Z",
         "ok": true,
         "found": 2,
         "live": 2
       },
       "chase": {
-        "checked": "2026-12-04T21:42:57.654026Z",
+        "checked": "2026-12-05T21:37:28.284245Z",
         "ok": true,
         "found": 1,
         "live": 2
       },
       "citi": {
-        "checked": "2026-12-04T21:42:57.654026Z",
+        "checked": "2026-12-05T21:37:28.284245Z",
         "ok": true,
         "found": 0,
         "live": 2
       },
       "rove": {
-        "checked": "2026-12-04T21:42:57.654026Z",
+        "checked": "2026-12-05T21:37:28.284245Z",
         "ok": true,
         "found": 1,
         "live": 1
