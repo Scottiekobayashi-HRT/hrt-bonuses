@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T21:37:28.284245Z",
+  "lastUpdated": "2026-12-06T21:32:46.573120Z",
   "bonuses": [
     {
       "bank": "amex",
@@ -12,10 +12,10 @@
       "bonusRatio": "1:1.35",
       "expiresDate": "2026-12-10",
       "startDate": "2026-10-20",
-      "notes": "Standard 1:1 transfer ratio to Marriott Bonvoy. 35% bonus elevates to 1:1.35.",
+      "notes": "Standard 1:1 transfer becomes 1:1.35 with bonus. Bonus points do not count toward elite status.",
       "sourceUrl": "https://frequentmiler.com/35-percent-transfer-bonus-american-express-membership-rewards-marriott-bonvoy/",
       "method": "auto",
-      "lastConfirmed": "2026-12-05",
+      "lastConfirmed": "2026-12-06",
       "id": 1
     },
     {
@@ -46,10 +46,10 @@
       "bonusRatio": "1:1.1",
       "expiresDate": "2026-12-16",
       "startDate": "2026-11-16",
-      "notes": "10% bonus to Avianca LifeMiles. 1,000 Amex = 1,100 LifeMiles.",
-      "sourceUrl": "https://thepointsguy.com/loyalty-programs/current-transfer-bonuses",
+      "notes": "Minimum 1,000 points per transfer. Standard 1:1 becomes 1:1.1 with bonus.",
+      "sourceUrl": "https://frequentmiler.com/amex-membership-rewards-10-transfer-bonus-avianca-lifemiles/",
       "method": "auto",
-      "lastConfirmed": "2026-12-05",
+      "lastConfirmed": "2026-12-06",
       "id": 3
     },
     {
@@ -63,10 +63,10 @@
       "bonusRatio": "1:1.15",
       "expiresDate": "2026-12-14",
       "startDate": "2026-11-15",
-      "notes": "First-ever bonus to Qatar. 1,000 miles = 1,150 Avios with bonus.",
+      "notes": "First Capital One bonus to Qatar. With bonus: 1,000 Cap One = 1,150 Avios.",
       "sourceUrl": "https://upgradedpoints.com/news/capital-one-qatar-airways-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-05",
+      "lastConfirmed": "2026-12-06",
       "id": 4
     },
     {
@@ -80,10 +80,10 @@
       "bonusRatio": "2:1.95",
       "expiresDate": "2026-12-31",
       "startDate": "2026-11-02",
-      "notes": "30% bonus extended through Dec 31. 1,000 miles = 975 ConnectMiles with bonus.",
+      "notes": "Originally expired Dec 1, extended through Dec 31. Min 1,000 miles. With bonus: 1,000 Cap One = 975 Copa.",
       "sourceUrl": "https://upgradedpoints.com/news/capital-one-copa-airlines-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-05",
+      "lastConfirmed": "2026-12-06",
       "id": 5
     },
     {
@@ -97,10 +97,10 @@
       "bonusRatio": "1:1.4",
       "expiresDate": "2026-12-30",
       "startDate": "2026-11-16",
-      "notes": "1,000 UR = 1,400 Virgin points with bonus. Minimum transfer 1,000 points.",
-      "sourceUrl": "https://onemileatatime.com/deals/chase-virgin-atlantic-transfer-bonus/",
+      "notes": "1,000 UR = 1,400 Virgin Points with bonus. Min 1,000 points.",
+      "sourceUrl": "https://awardwallet.com/news/chase-ultimate-rewards/virgin-atlantic-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-05",
+      "lastConfirmed": "2026-12-06",
       "id": 6
     },
     {
@@ -165,10 +165,10 @@
       "bonusRatio": "1:1.4",
       "expiresDate": "2026-12-31",
       "startDate": "2026-11-26",
-      "notes": "40% base bonus for Member/Gold; 50% for Platinum; 55% for Diamond status",
+      "notes": "40% base bonus; 50% for Platinum, 55% for Diamond status members",
       "sourceUrl": "https://awardwallet.com/news/rove-miles/rove-transfer-bonus",
       "method": "auto",
-      "lastConfirmed": "2026-12-05",
+      "lastConfirmed": "2026-12-06",
       "id": 10
     }
   ],
@@ -501,37 +501,37 @@
     ],
     "bankStatus": {
       "amex": {
-        "checked": "2026-12-05T21:37:28.284245Z",
+        "checked": "2026-12-06T21:32:46.573120Z",
         "ok": true,
-        "found": 3,
+        "found": 2,
         "live": 3
       },
       "bilt": {
-        "checked": "2026-12-05T21:37:28.284245Z",
+        "checked": "2026-12-06T21:32:46.573120Z",
         "ok": true,
         "found": 0,
         "live": 0
       },
       "capital-one": {
-        "checked": "2026-12-05T21:37:28.284245Z",
+        "checked": "2026-12-06T21:32:46.573120Z",
         "ok": true,
         "found": 2,
         "live": 2
       },
       "chase": {
-        "checked": "2026-12-05T21:37:28.284245Z",
+        "checked": "2026-12-06T21:32:46.573120Z",
         "ok": true,
         "found": 1,
         "live": 2
       },
       "citi": {
-        "checked": "2026-12-05T21:37:28.284245Z",
+        "checked": "2026-12-06T21:32:46.573120Z",
         "ok": true,
         "found": 0,
         "live": 2
       },
       "rove": {
-        "checked": "2026-12-05T21:37:28.284245Z",
+        "checked": "2026-12-06T21:32:46.573120Z",
         "ok": true,
         "found": 1,
         "live": 1
