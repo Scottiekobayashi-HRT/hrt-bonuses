@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T03:14:21.949592Z",
+  "lastUpdated": "2026-12-09T00:24:16.705834Z",
   "bonuses": [
     {
       "bank": "amex",
@@ -12,10 +12,10 @@
       "bonusRatio": "1:1.35",
       "expiresDate": "2026-12-10",
       "startDate": "2026-10-20",
-      "notes": "Transfer 1,000 MR points → 1,350 Marriott points. Transfers in 1,000-point increments, cannot be reversed.",
-      "sourceUrl": "https://upgradedpoints.com/news/current-credit-card-transfer-bonuses/",
+      "notes": "Expires tomorrow (Dec 10). Bonus ratio 1:1.35. Minimum transfer 1,000 points, transfers in 1,000-point increments.",
+      "sourceUrl": "https://thepointsguy.com/loyalty-programs/current-transfer-bonuses",
       "method": "auto",
-      "lastConfirmed": "2026-12-08",
+      "lastConfirmed": "2026-12-09",
       "id": 1
     },
     {
@@ -46,10 +46,10 @@
       "bonusRatio": "1:1.1",
       "expiresDate": "2026-12-16",
       "startDate": "2026-11-16",
-      "notes": "Transfer 1,000 MR points → 1,100 LifeMiles. Capped at 750,000 points.",
-      "sourceUrl": "https://upgradedpoints.com/news/current-credit-card-transfer-bonuses/",
+      "notes": "Bonus ratio 1:1.1. Minimum transfer 1,000 points, maximum 750,000 points.",
+      "sourceUrl": "https://frequentmiler.com/10-transfer-bonus-to-avianca-lifemiles-from-amex-membership-rewards/",
       "method": "auto",
-      "lastConfirmed": "2026-12-08",
+      "lastConfirmed": "2026-12-09",
       "id": 3
     },
     {
@@ -62,11 +62,11 @@
       "transferRatio": "1:1",
       "bonusRatio": "1:1.15",
       "expiresDate": "2026-12-14",
-      "startDate": "2026-11-15",
-      "notes": "First bonus since partner added Sept 2025. With bonus: 1,000 C1 miles = 1,150 Avios.",
-      "sourceUrl": "https://onemileatatime.com/deals/qatar-airways-transfer-bonus/",
+      "startDate": "2025-11-15",
+      "notes": "First transfer bonus from Capital One to Qatar Airways Privilege Club.",
+      "sourceUrl": "https://upgradedpoints.com/news/current-credit-card-transfer-bonuses/",
       "method": "auto",
-      "lastConfirmed": "2026-12-08",
+      "lastConfirmed": "2026-12-09",
       "id": 4
     },
     {
@@ -80,10 +80,10 @@
       "bonusRatio": "2:1.95",
       "expiresDate": "2026-12-31",
       "startDate": "2026-11-02",
-      "notes": "New partner launched Nov 2, 2026. Bonus extended to Dec 31. With bonus: 1,000 C1 miles = 975 Copa miles.",
+      "notes": "New transfer partner launched Nov 2, 2026. Bonus extended through Dec 31. Minimum 1,000 miles to transfer.",
       "sourceUrl": "https://upgradedpoints.com/news/capital-one-copa-airlines-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-08",
+      "lastConfirmed": "2026-12-09",
       "id": 5
     },
     {
@@ -97,10 +97,10 @@
       "bonusRatio": "1:1.4",
       "expiresDate": "2026-12-30",
       "startDate": "2026-11-16",
-      "notes": "40% bonus extends 1,000 points to 1,400 points. Min transfer 1,000 points, 1:1 normal rate.",
-      "sourceUrl": "https://www.point.me/insights/current-transfer-bonuses/",
+      "notes": "40% bonus until Dec 30, 2026. Minimum transfer 1,000 points. Transfers in 1,000-point increments.",
+      "sourceUrl": "https://upgradedpoints.com/news/chase-virgin-atlantic-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-08",
+      "lastConfirmed": "2026-12-09",
       "id": 6
     },
     {
@@ -160,15 +160,15 @@
       "partner": "Copa ConnectMiles",
       "partnerType": "airline",
       "partnerIcon": "✈️",
-      "bonusPct": 40,
+      "bonusPct": 55,
       "transferRatio": "1:1",
-      "bonusRatio": "1:1.4",
+      "bonusRatio": "1:1.55",
       "expiresDate": "2026-12-31",
       "startDate": "2026-11-26",
-      "notes": "Up to 55% for Diamond status (50% Platinum, 40% Member/Gold). Status-tiered bonus.",
+      "notes": "Up to 55% bonus varies by Rove status: 40% Member/Gold, 50% Platinum, 55% Diamond",
       "sourceUrl": "https://awardwallet.com/news/rove-miles/rove-transfer-bonus",
       "method": "auto",
-      "lastConfirmed": "2026-12-08",
+      "lastConfirmed": "2026-12-09",
       "id": 10
     }
   ],
@@ -501,37 +501,37 @@
     ],
     "bankStatus": {
       "amex": {
-        "checked": "2026-12-08T03:14:21.949592Z",
+        "checked": "2026-12-09T00:24:16.705834Z",
         "ok": true,
         "found": 2,
         "live": 3
       },
       "bilt": {
-        "checked": "2026-12-08T03:14:21.949592Z",
+        "checked": "2026-12-09T00:24:16.705834Z",
         "ok": true,
         "found": 0,
         "live": 0
       },
       "capital-one": {
-        "checked": "2026-12-08T03:14:21.949592Z",
+        "checked": "2026-12-09T00:24:16.705834Z",
         "ok": true,
         "found": 2,
         "live": 2
       },
       "chase": {
-        "checked": "2026-12-08T03:14:21.949592Z",
+        "checked": "2026-12-09T00:24:16.705834Z",
         "ok": true,
         "found": 1,
         "live": 2
       },
       "citi": {
-        "checked": "2026-12-08T03:14:21.949592Z",
+        "checked": "2026-12-09T00:24:16.705834Z",
         "ok": true,
         "found": 0,
         "live": 2
       },
       "rove": {
-        "checked": "2026-12-08T03:14:21.949592Z",
+        "checked": "2026-12-09T00:24:16.705834Z",
         "ok": true,
         "found": 1,
         "live": 1
