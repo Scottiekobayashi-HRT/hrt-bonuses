@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T06:50:53.165020Z",
+  "lastUpdated": "2026-12-12T06:48:58.706682Z",
   "bonuses": [
     {
       "bank": "amex",
@@ -29,10 +29,10 @@
       "bonusRatio": "1:1.1",
       "expiresDate": "2026-12-16",
       "startDate": "2026-11-16",
-      "notes": "Transfer capped at 750,000 points per transaction. No registration required.",
-      "sourceUrl": "https://www.pointscrowd.com/blog/amex-to-avianca-lifemiles-transfer-bonus/",
+      "notes": "1,000 Amex points = 1,100 LifeMiles. Max 750,000 points per transfer.",
+      "sourceUrl": "https://onemileatatime.com/deals/amex-avianca-lifemiles-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-11",
+      "lastConfirmed": "2026-12-12",
       "id": 2
     },
     {
@@ -45,11 +45,11 @@
       "transferRatio": "1:1",
       "bonusRatio": "1:1.15",
       "expiresDate": "2026-12-14",
-      "startDate": "2025-11-15",
-      "notes": "1,000 Capital One miles become 1,150 Avios with 15% bonus through Dec 14.",
+      "startDate": "2025-09-15",
+      "notes": "First transfer bonus to Qatar Airways since partnership added Sept 2025.",
       "sourceUrl": "https://upgradedpoints.com/news/current-credit-card-transfer-bonuses/",
       "method": "auto",
-      "lastConfirmed": "2026-12-11",
+      "lastConfirmed": "2026-12-12",
       "id": 3
     },
     {
@@ -63,10 +63,10 @@
       "bonusRatio": "2:1.95",
       "expiresDate": "2026-12-31",
       "startDate": "2026-11-02",
-      "notes": "Extended through Dec 31. Normal ratio 2:1.5 (1,000 miles = 750 ConnectMiles). With 30% bonus: 1,000 = 975.",
+      "notes": "New transfer partner launched Nov 2, 2026. Bonus extended from Dec 1 to Dec 31.",
       "sourceUrl": "https://upgradedpoints.com/news/capital-one-copa-airlines-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-11",
+      "lastConfirmed": "2026-12-12",
       "id": 4
     },
     {
@@ -80,10 +80,10 @@
       "bonusRatio": "1:1.4",
       "expiresDate": "2026-12-30",
       "startDate": "2026-11-16",
-      "notes": "1,000 points become 1,400. Transfers in 1,000-point increments. Expires 11:59 PM ET Dec 30.",
+      "notes": "1,000 UR = 1,400 Virgin Points with bonus. Transfers in 1,000-point increments.",
       "sourceUrl": "https://awardwallet.com/news/chase-ultimate-rewards/virgin-atlantic-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-11",
+      "lastConfirmed": "2026-12-12",
       "id": 5
     },
     {
@@ -143,15 +143,15 @@
       "partner": "Copa ConnectMiles",
       "partnerType": "airline",
       "partnerIcon": "✈️",
-      "bonusPct": 55,
+      "bonusPct": 40,
       "transferRatio": "1:1",
-      "bonusRatio": "1:1.55",
+      "bonusRatio": "1:1.4",
       "expiresDate": "2026-12-31",
       "startDate": "2026-11-26",
-      "notes": "Up to 55% for Diamond status; 40% Member/Gold, 50% Platinum. Transferred Sept 1, 2026.",
+      "notes": "Up to 55% for status members (Platinum 50%, Diamond 55%). Base 40% for Member/Gold.",
       "sourceUrl": "https://awardwallet.com/news/rove-miles/rove-transfer-bonus",
       "method": "auto",
-      "lastConfirmed": "2026-12-11",
+      "lastConfirmed": "2026-12-12",
       "id": 9
     }
   ],
@@ -501,37 +501,37 @@
     ],
     "bankStatus": {
       "amex": {
-        "checked": "2026-12-11T06:50:53.165020Z",
+        "checked": "2026-12-12T06:48:58.706682Z",
         "ok": true,
         "found": 1,
         "live": 2
       },
       "bilt": {
-        "checked": "2026-12-11T06:50:53.165020Z",
+        "checked": "2026-12-12T06:48:58.706682Z",
         "ok": true,
         "found": 0,
         "live": 0
       },
       "capital-one": {
-        "checked": "2026-12-11T06:50:53.165020Z",
+        "checked": "2026-12-12T06:48:58.706682Z",
         "ok": true,
         "found": 2,
         "live": 2
       },
       "chase": {
-        "checked": "2026-12-11T06:50:53.165020Z",
+        "checked": "2026-12-12T06:48:58.706682Z",
         "ok": true,
         "found": 1,
         "live": 2
       },
       "citi": {
-        "checked": "2026-12-11T06:50:53.165020Z",
+        "checked": "2026-12-12T06:48:58.706682Z",
         "ok": true,
         "found": 0,
         "live": 2
       },
       "rove": {
-        "checked": "2026-12-11T06:50:53.165020Z",
+        "checked": "2026-12-12T06:48:58.706682Z",
         "ok": true,
         "found": 1,
         "live": 1
