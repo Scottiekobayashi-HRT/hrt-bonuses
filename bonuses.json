@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T04:41:30.787910Z",
+  "lastUpdated": "2026-12-15T11:01:28.042200Z",
   "bonuses": [
     {
       "bank": "amex",
@@ -12,27 +12,27 @@
       "bonusRatio": "1:1.1",
       "expiresDate": "2026-12-16",
       "startDate": "2026-11-16",
-      "notes": "10% bonus to Avianca Lifemiles; 1,000 Amex points = 1,100 LifeMiles",
+      "notes": "1,000 Amex points = 1,100 LifeMiles with bonus. Max transfer 750,000 points.",
       "sourceUrl": "https://thepointsguy.com/loyalty-programs/current-transfer-bonuses",
       "method": "auto",
-      "lastConfirmed": "2026-12-14",
+      "lastConfirmed": "2026-12-15",
       "id": 1
     },
     {
-      "bank": "capital-one",
-      "bankName": "Capital One",
-      "partner": "Qatar Airways Privilege Club",
-      "partnerType": "airline",
-      "partnerIcon": "✈️",
-      "bonusPct": 15,
-      "transferRatio": "1:1",
-      "bonusRatio": "1:1.15",
-      "expiresDate": "2026-12-14",
-      "startDate": "2025-09-15",
-      "notes": "First-ever bonus to Qatar. Expires today Dec 14. Standard ratio 1:1, with bonus 1:1.15.",
-      "sourceUrl": "https://upgradedpoints.com/news/capital-one-qatar-airways-transfer-bonus/",
+      "bank": "amex",
+      "bankName": "American Express",
+      "partner": "Hilton Honors",
+      "partnerType": "hotel",
+      "partnerIcon": "🏨",
+      "bonusPct": 30,
+      "transferRatio": "1:2",
+      "bonusRatio": "1:2.6",
+      "expiresDate": "2026-12-31",
+      "startDate": "2026-12-14",
+      "notes": "1,000 Amex points = 2,600 Hilton points with bonus. May be targeted; check your account.",
+      "sourceUrl": "https://frequentmiler.com/amex-membership-rewards-hilton-honors-30-percent-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-14",
+      "lastConfirmed": "2026-12-15",
       "id": 2
     },
     {
@@ -46,10 +46,10 @@
       "bonusRatio": "2:1.95",
       "expiresDate": "2026-12-31",
       "startDate": "2026-11-02",
-      "notes": "30% bonus extended through Dec 31. Effective ratio with bonus: 1,000 Capital One = 975 Copa.",
+      "notes": "1,000 Capital One miles = 975 ConnectMiles with 30% bonus. Standard ratio 2:1.5. Minimum 1,000 miles to transfer.",
       "sourceUrl": "https://upgradedpoints.com/news/capital-one-copa-airlines-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-14",
+      "lastConfirmed": "2026-12-15",
       "id": 3
     },
     {
@@ -63,10 +63,10 @@
       "bonusRatio": "1:1.4",
       "expiresDate": "2026-12-30",
       "startDate": "2026-11-16",
-      "notes": "1,000 UR points become 1,400 Virgin points. Transfers in 1,000-point increments.",
+      "notes": "Minimum transfer 1,000 points in 1,000-point increments",
       "sourceUrl": "https://awardwallet.com/news/chase-ultimate-rewards/virgin-atlantic-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-14",
+      "lastConfirmed": "2026-12-15",
       "id": 4
     },
     {
@@ -126,19 +126,36 @@
       "partner": "Copa ConnectMiles",
       "partnerType": "airline",
       "partnerIcon": "✈️",
-      "bonusPct": 55,
+      "bonusPct": 40,
       "transferRatio": "1:1",
-      "bonusRatio": "1:1.55",
+      "bonusRatio": "1:1.4",
       "expiresDate": "2026-12-31",
       "startDate": "2026-11-26",
-      "notes": "Tiered by Rove status: Member/Gold 40%, Platinum 50%, Diamond 55%. Minimum transfers vary by tier.",
+      "notes": "Up to 55% for Diamond members; 50% for Platinum; 40% for Member/Gold based on Rove status tier",
       "sourceUrl": "https://awardwallet.com/news/rove-miles/rove-transfer-bonus",
       "method": "auto",
-      "lastConfirmed": "2026-12-14",
+      "lastConfirmed": "2026-12-15",
       "id": 8
     }
   ],
   "recentlyExpired": [
+    {
+      "bank": "capital-one",
+      "bankName": "Capital One",
+      "partner": "Qatar Airways Privilege Club",
+      "partnerType": "airline",
+      "partnerIcon": "✈️",
+      "bonusPct": 15,
+      "transferRatio": "1:1",
+      "bonusRatio": "1:1.15",
+      "expiresDate": "2026-12-14",
+      "startDate": "2025-09-15",
+      "notes": "First-ever bonus to Qatar. Expires today Dec 14. Standard ratio 1:1, with bonus 1:1.15.",
+      "sourceUrl": "https://upgradedpoints.com/news/capital-one-qatar-airways-transfer-bonus/",
+      "method": "auto",
+      "lastConfirmed": "2026-12-14",
+      "id": 2
+    },
     {
       "bank": "amex",
       "bankName": "American Express",
@@ -427,63 +444,12 @@
       "method": "auto",
       "lastConfirmed": "2026-11-20",
       "id": 5
-    },
-    {
-      "bank": "bilt",
-      "bankName": "Bilt",
-      "partner": "JetBlue TrueBlue",
-      "partnerType": "airline",
-      "partnerIcon": "✈️",
-      "bonusPct": 20,
-      "transferRatio": "1:1",
-      "bonusRatio": "1:1.2",
-      "expiresDate": "2026-11-14",
-      "startDate": "2026-10-15",
-      "notes": "Launch bonus through Nov 14 2026; min 1000 pts for most members, 2000 for Blue status",
-      "sourceUrl": "https://awardwallet.com/news/bilt-rewards/jetblue-trueblue-transfer-partner",
-      "method": "auto",
-      "lastConfirmed": "2026-10-20",
-      "id": 4
-    },
-    {
-      "bank": "citi",
-      "bankName": "Citi",
-      "partner": "Cathay Pacific Asia Miles",
-      "partnerType": "airline",
-      "partnerIcon": "✈️",
-      "bonusPct": 10,
-      "transferRatio": "1:1",
-      "bonusRatio": "1:1.1",
-      "expiresDate": "2026-11-14",
-      "startDate": "2026-10-25",
-      "notes": "Deadline 11:59 PM ET Nov 14, 2026. Rare bonus, last offered July 2024.",
-      "sourceUrl": "https://onemileatatime.com/deals/cathay-pacific-asia-miles-transfer-bonus/",
-      "method": "auto",
-      "lastConfirmed": "2026-11-14",
-      "id": 13
-    },
-    {
-      "bank": "rove",
-      "bankName": "Rove",
-      "partner": "JetBlue TrueBlue",
-      "partnerType": "airline",
-      "partnerIcon": "✈️",
-      "bonusPct": 20,
-      "transferRatio": "1:1",
-      "bonusRatio": "1:1.2",
-      "expiresDate": "2026-11-14",
-      "startDate": "2026-10-15",
-      "notes": "Rove's 22nd transfer partner, launched Oct 15 2026 with 20% bonus",
-      "sourceUrl": "https://awardwallet.com/news/rove-miles/jetblue-transfer-partner",
-      "method": "auto",
-      "lastConfirmed": "2026-11-14",
-      "id": 16
     }
   ],
   "meta": {
     "source": "HRT Auto-Updater v3.0",
     "bonusCount": 8,
-    "expiredCount": 20,
+    "expiredCount": 18,
     "banks": [
       "amex",
       "capital-one",
@@ -501,37 +467,37 @@
     ],
     "bankStatus": {
       "amex": {
-        "checked": "2026-12-14T04:41:30.787910Z",
+        "checked": "2026-12-15T11:01:28.042200Z",
         "ok": true,
-        "found": 1,
-        "live": 1
+        "found": 2,
+        "live": 2
       },
       "bilt": {
-        "checked": "2026-12-14T04:41:30.787910Z",
+        "checked": "2026-12-15T11:01:28.042200Z",
         "ok": true,
         "found": 0,
         "live": 0
       },
       "capital-one": {
-        "checked": "2026-12-14T04:41:30.787910Z",
+        "checked": "2026-12-15T11:01:28.042200Z",
         "ok": true,
-        "found": 2,
-        "live": 2
+        "found": 1,
+        "live": 1
       },
       "chase": {
-        "checked": "2026-12-14T04:41:30.787910Z",
+        "checked": "2026-12-15T11:01:28.042200Z",
         "ok": true,
         "found": 1,
         "live": 2
       },
       "citi": {
-        "checked": "2026-12-14T04:41:30.787910Z",
+        "checked": "2026-12-15T11:01:28.042200Z",
         "ok": true,
         "found": 0,
         "live": 2
       },
       "rove": {
-        "checked": "2026-12-14T04:41:30.787910Z",
+        "checked": "2026-12-15T11:01:28.042200Z",
         "ok": true,
         "found": 1,
         "live": 1
