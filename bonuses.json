@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T11:01:28.042200Z",
+  "lastUpdated": "2026-12-16T06:49:52.415819Z",
   "bonuses": [
     {
       "bank": "amex",
@@ -12,10 +12,10 @@
       "bonusRatio": "1:1.1",
       "expiresDate": "2026-12-16",
       "startDate": "2026-11-16",
-      "notes": "1,000 Amex points = 1,100 LifeMiles with bonus. Max transfer 750,000 points.",
+      "notes": "Expires today Dec 16, 2026. 1,000 MR = 1,100 LifeMiles with bonus.",
       "sourceUrl": "https://thepointsguy.com/loyalty-programs/current-transfer-bonuses",
       "method": "auto",
-      "lastConfirmed": "2026-12-15",
+      "lastConfirmed": "2026-12-16",
       "id": 1
     },
     {
@@ -29,10 +29,10 @@
       "bonusRatio": "1:2.6",
       "expiresDate": "2026-12-31",
       "startDate": "2026-12-14",
-      "notes": "1,000 Amex points = 2,600 Hilton points with bonus. May be targeted; check your account.",
-      "sourceUrl": "https://frequentmiler.com/amex-membership-rewards-hilton-honors-30-percent-transfer-bonus/",
+      "notes": "Targeted offer; 1,000 MR = 2,600 Hilton points with bonus. Min 1,000 pts.",
+      "sourceUrl": "https://awardwallet.com/news/amex-membership-rewards/hilton-transfer-bonus",
       "method": "auto",
-      "lastConfirmed": "2026-12-15",
+      "lastConfirmed": "2026-12-16",
       "id": 2
     },
     {
@@ -46,10 +46,10 @@
       "bonusRatio": "2:1.95",
       "expiresDate": "2026-12-31",
       "startDate": "2026-11-02",
-      "notes": "1,000 Capital One miles = 975 ConnectMiles with 30% bonus. Standard ratio 2:1.5. Minimum 1,000 miles to transfer.",
+      "notes": "1,000 Capital One miles = 975 ConnectMiles with bonus. Newest partner, bonus extended from Dec 1.",
       "sourceUrl": "https://upgradedpoints.com/news/capital-one-copa-airlines-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-15",
+      "lastConfirmed": "2026-12-16",
       "id": 3
     },
     {
@@ -63,10 +63,10 @@
       "bonusRatio": "1:1.4",
       "expiresDate": "2026-12-30",
       "startDate": "2026-11-16",
-      "notes": "Minimum transfer 1,000 points in 1,000-point increments",
+      "notes": "Transfer in 1,000-point increments. Receives 1,400 Virgin points per 1,000 UR transferred.",
       "sourceUrl": "https://awardwallet.com/news/chase-ultimate-rewards/virgin-atlantic-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-15",
+      "lastConfirmed": "2026-12-16",
       "id": 4
     },
     {
@@ -131,10 +131,10 @@
       "bonusRatio": "1:1.4",
       "expiresDate": "2026-12-31",
       "startDate": "2026-11-26",
-      "notes": "Up to 55% for Diamond members; 50% for Platinum; 40% for Member/Gold based on Rove status tier",
+      "notes": "40-55% bonus based on Rove Status: Member/Gold 40%, Platinum 50%, Diamond 55%",
       "sourceUrl": "https://awardwallet.com/news/rove-miles/rove-transfer-bonus",
       "method": "auto",
-      "lastConfirmed": "2026-12-15",
+      "lastConfirmed": "2026-12-16",
       "id": 8
     }
   ],
@@ -467,37 +467,37 @@
     ],
     "bankStatus": {
       "amex": {
-        "checked": "2026-12-15T11:01:28.042200Z",
+        "checked": "2026-12-16T06:49:52.415819Z",
         "ok": true,
         "found": 2,
         "live": 2
       },
       "bilt": {
-        "checked": "2026-12-15T11:01:28.042200Z",
+        "checked": "2026-12-16T06:49:52.415819Z",
         "ok": true,
         "found": 0,
         "live": 0
       },
       "capital-one": {
-        "checked": "2026-12-15T11:01:28.042200Z",
+        "checked": "2026-12-16T06:49:52.415819Z",
         "ok": true,
         "found": 1,
         "live": 1
       },
       "chase": {
-        "checked": "2026-12-15T11:01:28.042200Z",
+        "checked": "2026-12-16T06:49:52.415819Z",
         "ok": true,
         "found": 1,
         "live": 2
       },
       "citi": {
-        "checked": "2026-12-15T11:01:28.042200Z",
+        "checked": "2026-12-16T06:49:52.415819Z",
         "ok": true,
         "found": 0,
         "live": 2
       },
       "rove": {
-        "checked": "2026-12-15T11:01:28.042200Z",
+        "checked": "2026-12-16T06:49:52.415819Z",
         "ok": true,
         "found": 1,
         "live": 1
