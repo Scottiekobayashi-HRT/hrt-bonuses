@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T18:44:06.335095Z",
+  "lastUpdated": "2026-12-18T18:29:37.184591Z",
   "bonuses": [
     {
       "bank": "amex",
@@ -12,10 +12,10 @@
       "bonusRatio": "1:2.6",
       "expiresDate": "2026-12-31",
       "startDate": "2026-12-14",
-      "notes": "May be targeted; minimum 1,000 points; transfers in 1,000-point increments",
-      "sourceUrl": "https://awardwallet.com/news/amex-membership-rewards/hilton-transfer-bonus",
+      "notes": "Offer may be targeted; bonus points don't count toward elite status",
+      "sourceUrl": "https://awardwallet.com/news/amex-membership-rewards/hilton-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-17",
+      "lastConfirmed": "2026-12-18",
       "id": 1
     },
     {
@@ -29,10 +29,10 @@
       "bonusRatio": "2:1.95",
       "expiresDate": "2026-12-31",
       "startDate": "2026-11-02",
-      "notes": "Extended from Dec 1. Standard ratio 2:1.5 (1,000:750), with bonus 1,000:975.",
+      "notes": "New partner launched Nov 2026. With 30% bonus: 1,000 Cap One = 975 Copa. Min 1,000 miles.",
       "sourceUrl": "https://upgradedpoints.com/news/capital-one-copa-airlines-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-17",
+      "lastConfirmed": "2026-12-18",
       "id": 2
     },
     {
@@ -46,10 +46,10 @@
       "bonusRatio": "1:1.4",
       "expiresDate": "2026-12-30",
       "startDate": "2026-11-16",
-      "notes": "Minimum transfer 1,000 points, bonus through 11:59 PM ET Dec 30",
-      "sourceUrl": "https://awardtravelfinder.com/transfer-bonuses/chase-ultimate-rewards",
+      "notes": "Minimum 1,000 point transfers in 1,000 point increments",
+      "sourceUrl": "https://awardwallet.com/news/chase-ultimate-rewards/virgin-atlantic-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-17",
+      "lastConfirmed": "2026-12-18",
       "id": 3
     },
     {
@@ -72,6 +72,76 @@
     {
       "bank": "citi",
       "bankName": "Citi",
+      "partner": "Kris+/KrisPay",
+      "partnerType": "airline",
+      "partnerIcon": "✈️",
+      "bonusPct": 8,
+      "transferRatio": "1:0.34",
+      "bonusRatio": "1:0.3672",
+      "expiresDate": "2027-02-25",
+      "startDate": "2026-11-18",
+      "notes": "Lower minimum: 10,000 ThankYou Points vs usual 25,000. Converts to KrisPay miles.",
+      "sourceUrl": "https://mainlymiles.com/2026/11/18/kris-plus-8-bonus-citi-points-transfers/",
+      "method": "auto",
+      "lastConfirmed": "2026-11-18",
+      "id": 5
+    },
+    {
+      "bank": "rove",
+      "bankName": "Rove",
+      "partner": "Japan Airlines Mileage Bank",
+      "partnerType": "airline",
+      "partnerIcon": "✈️",
+      "bonusPct": 65,
+      "transferRatio": "1:1",
+      "bonusRatio": "1:1.65",
+      "expiresDate": "2026-12-24",
+      "startDate": "2026-12-18",
+      "notes": "Up to 65% (Diamond), 60% (Platinum), 50% (Member/Gold). Through 11:59 PM ET.",
+      "sourceUrl": "https://frequentmiler.com/up-to-65-transfer-bonus-to-japan-airlines-mileage-bank-from-rove-miles/",
+      "method": "auto",
+      "lastConfirmed": "2026-12-18",
+      "id": 6
+    },
+    {
+      "bank": "rove",
+      "bankName": "Rove",
+      "partner": "Turkish Airlines Miles&Smiles",
+      "partnerType": "airline",
+      "partnerIcon": "✈️",
+      "bonusPct": 65,
+      "transferRatio": "1:1",
+      "bonusRatio": "1:1.65",
+      "expiresDate": "2026-12-24",
+      "startDate": "2026-12-12",
+      "notes": "Up to 65% (Diamond), 60% (Platinum), 50% (Member/Gold). Through 11:59 PM ET.",
+      "sourceUrl": "https://frequentmiler.com/50-65-transfer-bonus-to-turkish-milessmiles-from-rove-miles/",
+      "method": "auto",
+      "lastConfirmed": "2026-12-18",
+      "id": 7
+    },
+    {
+      "bank": "rove",
+      "bankName": "Rove",
+      "partner": "Copa ConnectMiles",
+      "partnerType": "airline",
+      "partnerIcon": "✈️",
+      "bonusPct": 55,
+      "transferRatio": "1:1",
+      "bonusRatio": "1:1.55",
+      "expiresDate": "2026-12-31",
+      "startDate": "2026-11-26",
+      "notes": "Up to 55% (Diamond), 50% (Platinum), 40% (Member/Gold). Extended through Dec 31.",
+      "sourceUrl": "https://awardwallet.com/news/rove-miles/rove-transfer-bonus",
+      "method": "auto",
+      "lastConfirmed": "2026-12-18",
+      "id": 8
+    }
+  ],
+  "recentlyExpired": [
+    {
+      "bank": "citi",
+      "bankName": "Citi",
       "partner": "Avianca LifeMiles",
       "partnerType": "airline",
       "partnerIcon": "✈️",
@@ -86,59 +156,6 @@
       "lastConfirmed": "2026-11-11",
       "id": 5
     },
-    {
-      "bank": "citi",
-      "bankName": "Citi",
-      "partner": "Kris+/KrisPay",
-      "partnerType": "airline",
-      "partnerIcon": "✈️",
-      "bonusPct": 8,
-      "transferRatio": "1:0.34",
-      "bonusRatio": "1:0.3672",
-      "expiresDate": "2027-02-25",
-      "startDate": "2026-11-18",
-      "notes": "Lower minimum: 10,000 ThankYou Points vs usual 25,000. Converts to KrisPay miles.",
-      "sourceUrl": "https://mainlymiles.com/2026/11/18/kris-plus-8-bonus-citi-points-transfers/",
-      "method": "auto",
-      "lastConfirmed": "2026-11-18",
-      "id": 6
-    },
-    {
-      "bank": "rove",
-      "bankName": "Rove",
-      "partner": "Turkish Airlines Miles&Smiles",
-      "partnerType": "airline",
-      "partnerIcon": "✈️",
-      "bonusPct": 50,
-      "transferRatio": "1:1",
-      "bonusRatio": "1:1.5",
-      "expiresDate": "2026-12-24",
-      "startDate": "2026-12-12",
-      "notes": "50% Member/Gold, 60% Platinum, 65% Diamond. Part of 12 Days of Rovemas.",
-      "sourceUrl": "https://thepointsparty.com/articles/rove-turkish-miles-smiles-transfer-bonus-december-2026",
-      "method": "auto",
-      "lastConfirmed": "2026-12-17",
-      "id": 7
-    },
-    {
-      "bank": "rove",
-      "bankName": "Rove",
-      "partner": "Copa ConnectMiles",
-      "partnerType": "airline",
-      "partnerIcon": "✈️",
-      "bonusPct": 40,
-      "transferRatio": "1:1",
-      "bonusRatio": "1:1.4",
-      "expiresDate": "2026-12-31",
-      "startDate": "2026-11-26",
-      "notes": "40% Member/Gold, 50% Platinum, 55% Diamond. Max 55% by elite status.",
-      "sourceUrl": "https://thepointsparty.com/articles/rove-turkish-miles-smiles-transfer-bonus-december-2026",
-      "method": "auto",
-      "lastConfirmed": "2026-12-17",
-      "id": 8
-    }
-  ],
-  "recentlyExpired": [
     {
       "bank": "amex",
       "bankName": "American Express",
@@ -466,7 +483,7 @@
   "meta": {
     "source": "HRT Auto-Updater v3.0",
     "bonusCount": 8,
-    "expiredCount": 19,
+    "expiredCount": 20,
     "banks": [
       "amex",
       "capital-one",
@@ -484,40 +501,40 @@
     ],
     "bankStatus": {
       "amex": {
-        "checked": "2026-12-17T18:44:06.335095Z",
+        "checked": "2026-12-18T18:29:37.184591Z",
         "ok": true,
         "found": 1,
         "live": 1
       },
       "bilt": {
-        "checked": "2026-12-17T18:44:06.335095Z",
+        "checked": "2026-12-18T18:29:37.184591Z",
         "ok": true,
         "found": 0,
         "live": 0
       },
       "capital-one": {
-        "checked": "2026-12-17T18:44:06.335095Z",
+        "checked": "2026-12-18T18:29:37.184591Z",
         "ok": true,
         "found": 1,
         "live": 1
       },
       "chase": {
-        "checked": "2026-12-17T18:44:06.335095Z",
+        "checked": "2026-12-18T18:29:37.184591Z",
         "ok": true,
         "found": 1,
         "live": 2
       },
       "citi": {
-        "checked": "2026-12-17T18:44:06.335095Z",
+        "checked": "2026-12-18T18:29:37.184591Z",
         "ok": true,
         "found": 0,
-        "live": 2
+        "live": 1
       },
       "rove": {
-        "checked": "2026-12-17T18:44:06.335095Z",
+        "checked": "2026-12-18T18:29:37.184591Z",
         "ok": true,
-        "found": 2,
-        "live": 2
+        "found": 3,
+        "live": 3
       }
     }
   }
