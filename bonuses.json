@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T18:29:37.184591Z",
+  "lastUpdated": "2026-12-19T17:57:22.999911Z",
   "bonuses": [
     {
       "bank": "amex",
@@ -12,10 +12,10 @@
       "bonusRatio": "1:2.6",
       "expiresDate": "2026-12-31",
       "startDate": "2026-12-14",
-      "notes": "Offer may be targeted; bonus points don't count toward elite status",
+      "notes": "May be targeted; check Amex account. Minimum 1,000 point transfer. Bonus points don't count toward elite status.",
       "sourceUrl": "https://awardwallet.com/news/amex-membership-rewards/hilton-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-18",
+      "lastConfirmed": "2026-12-19",
       "id": 1
     },
     {
@@ -29,10 +29,10 @@
       "bonusRatio": "2:1.95",
       "expiresDate": "2026-12-31",
       "startDate": "2026-11-02",
-      "notes": "New partner launched Nov 2026. With 30% bonus: 1,000 Cap One = 975 Copa. Min 1,000 miles.",
-      "sourceUrl": "https://upgradedpoints.com/news/capital-one-copa-airlines-transfer-bonus/",
+      "notes": "New partner launched Nov 2026. 30% bonus extended from Dec 1 to Dec 31. With bonus: 1,000 Capital One = 975 Copa",
+      "sourceUrl": "https://frequentmiler.com/copa-added-as-new-capital-one-transfer-partner-21-5-30-launch-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-18",
+      "lastConfirmed": "2026-12-19",
       "id": 2
     },
     {
@@ -46,10 +46,10 @@
       "bonusRatio": "1:1.4",
       "expiresDate": "2026-12-30",
       "startDate": "2026-11-16",
-      "notes": "Minimum 1,000 point transfers in 1,000 point increments",
+      "notes": "Transfer in 1,000 point increments. Bonus typically posts immediately but may take up to 7 days.",
       "sourceUrl": "https://awardwallet.com/news/chase-ultimate-rewards/virgin-atlantic-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-18",
+      "lastConfirmed": "2026-12-19",
       "id": 3
     },
     {
@@ -92,15 +92,15 @@
       "partner": "Japan Airlines Mileage Bank",
       "partnerType": "airline",
       "partnerIcon": "✈️",
-      "bonusPct": 65,
+      "bonusPct": 50,
       "transferRatio": "1:1",
-      "bonusRatio": "1:1.65",
+      "bonusRatio": "1:1.5",
       "expiresDate": "2026-12-24",
       "startDate": "2026-12-18",
-      "notes": "Up to 65% (Diamond), 60% (Platinum), 50% (Member/Gold). Through 11:59 PM ET.",
+      "notes": "50% base bonus; 60% for Platinum, 65% for Diamond members",
       "sourceUrl": "https://frequentmiler.com/up-to-65-transfer-bonus-to-japan-airlines-mileage-bank-from-rove-miles/",
       "method": "auto",
-      "lastConfirmed": "2026-12-18",
+      "lastConfirmed": "2026-12-19",
       "id": 6
     },
     {
@@ -109,15 +109,15 @@
       "partner": "Turkish Airlines Miles&Smiles",
       "partnerType": "airline",
       "partnerIcon": "✈️",
-      "bonusPct": 65,
+      "bonusPct": 50,
       "transferRatio": "1:1",
-      "bonusRatio": "1:1.65",
+      "bonusRatio": "1:1.5",
       "expiresDate": "2026-12-24",
       "startDate": "2026-12-12",
-      "notes": "Up to 65% (Diamond), 60% (Platinum), 50% (Member/Gold). Through 11:59 PM ET.",
+      "notes": "50% base bonus; 60% for Platinum, 65% for Diamond members",
       "sourceUrl": "https://frequentmiler.com/50-65-transfer-bonus-to-turkish-milessmiles-from-rove-miles/",
       "method": "auto",
-      "lastConfirmed": "2026-12-18",
+      "lastConfirmed": "2026-12-19",
       "id": 7
     },
     {
@@ -126,15 +126,15 @@
       "partner": "Copa ConnectMiles",
       "partnerType": "airline",
       "partnerIcon": "✈️",
-      "bonusPct": 55,
+      "bonusPct": 40,
       "transferRatio": "1:1",
-      "bonusRatio": "1:1.55",
+      "bonusRatio": "1:1.4",
       "expiresDate": "2026-12-31",
       "startDate": "2026-11-26",
-      "notes": "Up to 55% (Diamond), 50% (Platinum), 40% (Member/Gold). Extended through Dec 31.",
-      "sourceUrl": "https://awardwallet.com/news/rove-miles/rove-transfer-bonus",
+      "notes": "40% for Member/Gold, 50% for Platinum, 55% for Diamond",
+      "sourceUrl": "https://pointstopictures.com/news/rove-copa-connectmiles-transfer-bonus-december-2026/",
       "method": "auto",
-      "lastConfirmed": "2026-12-18",
+      "lastConfirmed": "2026-12-19",
       "id": 8
     }
   ],
@@ -501,37 +501,37 @@
     ],
     "bankStatus": {
       "amex": {
-        "checked": "2026-12-18T18:29:37.184591Z",
+        "checked": "2026-12-19T17:57:22.999911Z",
         "ok": true,
         "found": 1,
         "live": 1
       },
       "bilt": {
-        "checked": "2026-12-18T18:29:37.184591Z",
+        "checked": "2026-12-19T17:57:22.999911Z",
         "ok": true,
         "found": 0,
         "live": 0
       },
       "capital-one": {
-        "checked": "2026-12-18T18:29:37.184591Z",
+        "checked": "2026-12-19T17:57:22.999911Z",
         "ok": true,
         "found": 1,
         "live": 1
       },
       "chase": {
-        "checked": "2026-12-18T18:29:37.184591Z",
+        "checked": "2026-12-19T17:57:22.999911Z",
         "ok": true,
         "found": 1,
         "live": 2
       },
       "citi": {
-        "checked": "2026-12-18T18:29:37.184591Z",
+        "checked": "2026-12-19T17:57:22.999911Z",
         "ok": true,
         "found": 0,
         "live": 1
       },
       "rove": {
-        "checked": "2026-12-18T18:29:37.184591Z",
+        "checked": "2026-12-19T17:57:22.999911Z",
         "ok": true,
         "found": 3,
         "live": 3
