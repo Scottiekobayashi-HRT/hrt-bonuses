@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T18:00:59.661748Z",
+  "lastUpdated": "2026-12-21T21:53:13.294904Z",
   "bonuses": [
     {
       "bank": "amex",
@@ -12,10 +12,10 @@
       "bonusRatio": "1:2.6",
       "expiresDate": "2026-12-31",
       "startDate": "2026-12-14",
-      "notes": "30% bonus elevates ratio to 1:2.6. May be targeted; check account. Min 1,000 pts.",
+      "notes": "May be targeted; bonus points do not count toward elite qualification",
       "sourceUrl": "https://awardwallet.com/news/amex-membership-rewards/hilton-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-20",
+      "lastConfirmed": "2026-12-21",
       "id": 1
     },
     {
@@ -29,10 +29,10 @@
       "bonusRatio": "2:1.95",
       "expiresDate": "2026-12-31",
       "startDate": "2026-11-02",
-      "notes": "Launched Nov 2 2026. With bonus: 1000 Capital One miles = 975 ConnectMiles",
-      "sourceUrl": "https://frequentmiler.com/copa-added-as-new-capital-one-transfer-partner-21-5-30-launch-transfer-bonus/",
+      "notes": "New partner launched Nov 2026. With bonus: 1,000 miles = 975 ConnectMiles",
+      "sourceUrl": "https://upgradedpoints.com/news/capital-one-copa-airlines-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-20",
+      "lastConfirmed": "2026-12-21",
       "id": 2
     },
     {
@@ -46,10 +46,10 @@
       "bonusRatio": "1:1.4",
       "expiresDate": "2026-12-30",
       "startDate": "2026-11-16",
-      "notes": "Minimum 1,000 point transfers. Bonus deposited within 7 days.",
+      "notes": "Minimum 1,000 point transfer in 1,000 point increments. Transfers typically instant.",
       "sourceUrl": "https://awardwallet.com/news/chase-ultimate-rewards/virgin-atlantic-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-20",
+      "lastConfirmed": "2026-12-21",
       "id": 3
     },
     {
@@ -97,10 +97,10 @@
       "bonusRatio": "1:1.5",
       "expiresDate": "2026-12-24",
       "startDate": "2026-12-18",
-      "notes": "Up to 65% for Diamond members (60% Platinum, 50% base). Part of 12 Days of Rovemas.",
-      "sourceUrl": "https://frequentmiler.com/up-to-65-transfer-bonus-to-japan-airlines-mileage-bank-from-rove-miles/",
+      "notes": "Up to 65% with elite status (Plat 60%, Diamond 65%). Member/Gold 50%.",
+      "sourceUrl": "https://awardwallet.com/news/rove-miles/rove-transfer-bonus",
       "method": "auto",
-      "lastConfirmed": "2026-12-20",
+      "lastConfirmed": "2026-12-21",
       "id": 6
     },
     {
@@ -114,10 +114,10 @@
       "bonusRatio": "1:1.5",
       "expiresDate": "2026-12-24",
       "startDate": "2026-12-12",
-      "notes": "Up to 65% for Diamond members (60% Platinum, 50% base). Part of 12 Days of Rovemas.",
-      "sourceUrl": "https://frequentmiler.com/50-65-transfer-bonus-to-turkish-milessmiles-from-rove-miles/",
+      "notes": "Up to 65% with elite status (Plat 60%, Diamond 65%). Member/Gold 50%.",
+      "sourceUrl": "https://awardwallet.com/news/rove-miles/rove-transfer-bonus",
       "method": "auto",
-      "lastConfirmed": "2026-12-20",
+      "lastConfirmed": "2026-12-21",
       "id": 7
     },
     {
@@ -131,10 +131,10 @@
       "bonusRatio": "1:1.4",
       "expiresDate": "2026-12-31",
       "startDate": "2026-11-26",
-      "notes": "Up to 55% for Diamond members (50% Platinum, 40% base). Extended Black Friday bonus.",
-      "sourceUrl": "https://pointstopictures.com/news/rove-copa-connectmiles-transfer-bonus-december-2026/",
+      "notes": "Up to 55% with elite status (Plat 50%, Diamond 55%). Member/Gold 40%.",
+      "sourceUrl": "https://awardwallet.com/news/rove-miles/rove-transfer-bonus",
       "method": "auto",
-      "lastConfirmed": "2026-12-20",
+      "lastConfirmed": "2026-12-21",
       "id": 8
     }
   ],
@@ -461,29 +461,12 @@
       "method": "auto",
       "lastConfirmed": "2026-11-24",
       "id": 1
-    },
-    {
-      "bank": "capital-one",
-      "bankName": "Capital One",
-      "partner": "Virgin Atlantic Flying Club",
-      "partnerType": "airline",
-      "partnerIcon": "✈️",
-      "bonusPct": 30,
-      "transferRatio": "1:1",
-      "bonusRatio": "1:1.3",
-      "expiresDate": "2026-11-20",
-      "startDate": "2026-10-21",
-      "notes": "Expires today at 11:59 PM ET",
-      "sourceUrl": "https://upgradedpoints.com/news/current-credit-card-transfer-bonuses/",
-      "method": "auto",
-      "lastConfirmed": "2026-11-20",
-      "id": 5
     }
   ],
   "meta": {
     "source": "HRT Auto-Updater v3.0",
     "bonusCount": 8,
-    "expiredCount": 20,
+    "expiredCount": 19,
     "banks": [
       "amex",
       "capital-one",
@@ -501,37 +484,37 @@
     ],
     "bankStatus": {
       "amex": {
-        "checked": "2026-12-20T18:00:59.661748Z",
+        "checked": "2026-12-21T21:53:13.294904Z",
         "ok": true,
         "found": 1,
         "live": 1
       },
       "bilt": {
-        "checked": "2026-12-20T18:00:59.661748Z",
+        "checked": "2026-12-21T21:53:13.294904Z",
         "ok": true,
         "found": 0,
         "live": 0
       },
       "capital-one": {
-        "checked": "2026-12-20T18:00:59.661748Z",
+        "checked": "2026-12-21T21:53:13.294904Z",
         "ok": true,
         "found": 1,
         "live": 1
       },
       "chase": {
-        "checked": "2026-12-20T18:00:59.661748Z",
+        "checked": "2026-12-21T21:53:13.294904Z",
         "ok": true,
         "found": 1,
         "live": 2
       },
       "citi": {
-        "checked": "2026-12-20T18:00:59.661748Z",
+        "checked": "2026-12-21T21:53:13.294904Z",
         "ok": true,
         "found": 0,
         "live": 1
       },
       "rove": {
-        "checked": "2026-12-20T18:00:59.661748Z",
+        "checked": "2026-12-21T21:53:13.294904Z",
         "ok": true,
         "found": 3,
         "live": 3
