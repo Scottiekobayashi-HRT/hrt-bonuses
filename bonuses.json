@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T21:53:13.294904Z",
+  "lastUpdated": "2026-12-22T20:04:17.943138Z",
   "bonuses": [
     {
       "bank": "amex",
@@ -12,10 +12,10 @@
       "bonusRatio": "1:2.6",
       "expiresDate": "2026-12-31",
       "startDate": "2026-12-14",
-      "notes": "May be targeted; bonus points do not count toward elite qualification",
+      "notes": "May be targeted; offer visible in account before transfer. Bonus points do not count toward elite status.",
       "sourceUrl": "https://awardwallet.com/news/amex-membership-rewards/hilton-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-21",
+      "lastConfirmed": "2026-12-22",
       "id": 1
     },
     {
@@ -29,10 +29,10 @@
       "bonusRatio": "2:1.95",
       "expiresDate": "2026-12-31",
       "startDate": "2026-11-02",
-      "notes": "New partner launched Nov 2026. With bonus: 1,000 miles = 975 ConnectMiles",
-      "sourceUrl": "https://upgradedpoints.com/news/capital-one-copa-airlines-transfer-bonus/",
+      "notes": "New transfer partner launched Nov 2, 2026. Bonus extended from Dec 1 to Dec 31. With bonus: 1,000 miles = 975 ConnectMiles.",
+      "sourceUrl": "https://frequentmiler.com/copa-added-as-new-capital-one-transfer-partner-21-5-30-launch-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-21",
+      "lastConfirmed": "2026-12-22",
       "id": 2
     },
     {
@@ -46,10 +46,10 @@
       "bonusRatio": "1:1.4",
       "expiresDate": "2026-12-30",
       "startDate": "2026-11-16",
-      "notes": "Minimum 1,000 point transfer in 1,000 point increments. Transfers typically instant.",
+      "notes": "Transfers in 1,000-point increments. Receives 1,400 Virgin points per 1,000 Chase UR points.",
       "sourceUrl": "https://awardwallet.com/news/chase-ultimate-rewards/virgin-atlantic-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-21",
+      "lastConfirmed": "2026-12-22",
       "id": 3
     },
     {
@@ -92,15 +92,15 @@
       "partner": "Japan Airlines Mileage Bank",
       "partnerType": "airline",
       "partnerIcon": "✈️",
-      "bonusPct": 50,
+      "bonusPct": 65,
       "transferRatio": "1:1",
-      "bonusRatio": "1:1.5",
+      "bonusRatio": "1:1.65",
       "expiresDate": "2026-12-24",
       "startDate": "2026-12-18",
-      "notes": "Up to 65% with elite status (Plat 60%, Diamond 65%). Member/Gold 50%.",
+      "notes": "Up to 65% (Diamond), 60% (Platinum), 50% (Member/Gold). Ends 11:59 PM ET Dec 24.",
       "sourceUrl": "https://awardwallet.com/news/rove-miles/rove-transfer-bonus",
       "method": "auto",
-      "lastConfirmed": "2026-12-21",
+      "lastConfirmed": "2026-12-22",
       "id": 6
     },
     {
@@ -109,15 +109,15 @@
       "partner": "Turkish Airlines Miles&Smiles",
       "partnerType": "airline",
       "partnerIcon": "✈️",
-      "bonusPct": 50,
+      "bonusPct": 65,
       "transferRatio": "1:1",
-      "bonusRatio": "1:1.5",
+      "bonusRatio": "1:1.65",
       "expiresDate": "2026-12-24",
       "startDate": "2026-12-12",
-      "notes": "Up to 65% with elite status (Plat 60%, Diamond 65%). Member/Gold 50%.",
+      "notes": "Up to 65% (Diamond), 60% (Platinum), 50% (Member/Gold). Ends 11:59 PM ET Dec 24.",
       "sourceUrl": "https://awardwallet.com/news/rove-miles/rove-transfer-bonus",
       "method": "auto",
-      "lastConfirmed": "2026-12-21",
+      "lastConfirmed": "2026-12-22",
       "id": 7
     },
     {
@@ -126,15 +126,15 @@
       "partner": "Copa ConnectMiles",
       "partnerType": "airline",
       "partnerIcon": "✈️",
-      "bonusPct": 40,
+      "bonusPct": 55,
       "transferRatio": "1:1",
-      "bonusRatio": "1:1.4",
+      "bonusRatio": "1:1.55",
       "expiresDate": "2026-12-31",
       "startDate": "2026-11-26",
-      "notes": "Up to 55% with elite status (Plat 50%, Diamond 55%). Member/Gold 40%.",
+      "notes": "Up to 55% (Diamond), 50% (Platinum), 40% (Member/Gold). Ends 11:59 PM ET Dec 31.",
       "sourceUrl": "https://awardwallet.com/news/rove-miles/rove-transfer-bonus",
       "method": "auto",
-      "lastConfirmed": "2026-12-21",
+      "lastConfirmed": "2026-12-22",
       "id": 8
     }
   ],
@@ -484,37 +484,37 @@
     ],
     "bankStatus": {
       "amex": {
-        "checked": "2026-12-21T21:53:13.294904Z",
+        "checked": "2026-12-22T20:04:17.943138Z",
         "ok": true,
         "found": 1,
         "live": 1
       },
       "bilt": {
-        "checked": "2026-12-21T21:53:13.294904Z",
+        "checked": "2026-12-22T20:04:17.943138Z",
         "ok": true,
         "found": 0,
         "live": 0
       },
       "capital-one": {
-        "checked": "2026-12-21T21:53:13.294904Z",
+        "checked": "2026-12-22T20:04:17.943138Z",
         "ok": true,
         "found": 1,
         "live": 1
       },
       "chase": {
-        "checked": "2026-12-21T21:53:13.294904Z",
+        "checked": "2026-12-22T20:04:17.943138Z",
         "ok": true,
         "found": 1,
         "live": 2
       },
       "citi": {
-        "checked": "2026-12-21T21:53:13.294904Z",
+        "checked": "2026-12-22T20:04:17.943138Z",
         "ok": true,
         "found": 0,
         "live": 1
       },
       "rove": {
-        "checked": "2026-12-21T21:53:13.294904Z",
+        "checked": "2026-12-22T20:04:17.943138Z",
         "ok": true,
         "found": 3,
         "live": 3
