@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T19:43:47.339456Z",
+  "lastUpdated": "2026-12-24T19:42:21.944695Z",
   "bonuses": [
     {
       "bank": "amex",
@@ -12,10 +12,10 @@
       "bonusRatio": "1:2.6",
       "expiresDate": "2026-12-31",
       "startDate": "2026-12-14",
-      "notes": "Targeted offer; may not appear for all cardholders. Minimum 1,000 point transfer. Bonus points do not count toward elite status.",
+      "notes": "Minimum 1,000 point transfer. Bonus may be targeted; verify in account before transferring.",
       "sourceUrl": "https://frequentmiler.com/amex-membership-rewards-hilton-honors-30-percent-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-23",
+      "lastConfirmed": "2026-12-24",
       "id": 1
     },
     {
@@ -25,14 +25,14 @@
       "partnerType": "airline",
       "partnerIcon": "✈️",
       "bonusPct": 30,
-      "transferRatio": "2:1.5",
-      "bonusRatio": "2:1.95",
+      "transferRatio": "1:0.75",
+      "bonusRatio": "1:0.975",
       "expiresDate": "2026-12-31",
       "startDate": "2026-11-02",
-      "notes": "New partner launch bonus. Elevated ratio with bonus is 1,000 CO miles = 975 Copa miles. Minimum 1,000 mile transfer.",
+      "notes": "New partner launched Nov 2026. Standard ratio 1:0.75 (2:1.5). With 30% bonus: 1,000 miles = 975 ConnectMiles.",
       "sourceUrl": "https://upgradedpoints.com/news/capital-one-copa-airlines-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-23",
+      "lastConfirmed": "2026-12-24",
       "id": 2
     },
     {
@@ -46,10 +46,10 @@
       "bonusRatio": "1:1.4",
       "expiresDate": "2026-12-30",
       "startDate": "2026-11-16",
-      "notes": "Transfer in 1,000 point increments; bonus valid through 11:59 PM ET Dec 30",
+      "notes": "Minimum transfer 1,000 points in 1,000-point increments. Bonus typically posts immediately.",
       "sourceUrl": "https://awardwallet.com/news/chase-ultimate-rewards/virgin-atlantic-transfer-bonus/",
       "method": "auto",
-      "lastConfirmed": "2026-12-23",
+      "lastConfirmed": "2026-12-24",
       "id": 3
     },
     {
@@ -97,10 +97,10 @@
       "bonusRatio": "1:1.5",
       "expiresDate": "2026-12-24",
       "startDate": "2026-12-18",
-      "notes": "Up to 65% for Diamond status (60% Platinum, 50% Member/Gold). Ends 11:59 PM ET Dec 24.",
+      "notes": "Up to 65% bonus with elite status (Platinum 60%, Diamond 65%). Expires 11:59 PM ET.",
       "sourceUrl": "https://frequentmiler.com/up-to-65-transfer-bonus-to-japan-airlines-mileage-bank-from-rove-miles/",
       "method": "auto",
-      "lastConfirmed": "2026-12-23",
+      "lastConfirmed": "2026-12-24",
       "id": 6
     },
     {
@@ -114,10 +114,10 @@
       "bonusRatio": "1:1.5",
       "expiresDate": "2026-12-24",
       "startDate": "2026-12-12",
-      "notes": "Up to 65% for Diamond status (60% Platinum, 50% Member/Gold). Ends 11:59 PM ET Dec 24.",
+      "notes": "Up to 65% bonus with elite status (Platinum 60%, Diamond 65%). Expires 11:59 PM ET.",
       "sourceUrl": "https://frequentmiler.com/50-65-transfer-bonus-to-turkish-milessmiles-from-rove-miles/",
       "method": "auto",
-      "lastConfirmed": "2026-12-23",
+      "lastConfirmed": "2026-12-24",
       "id": 7
     },
     {
@@ -131,10 +131,10 @@
       "bonusRatio": "1:1.4",
       "expiresDate": "2026-12-31",
       "startDate": "2026-09-01",
-      "notes": "Up to 55% for Diamond status (50% Platinum, 40% Member/Gold). Added Sept 1, 2026.",
+      "notes": "Up to 55% bonus with elite status (Platinum 50%, Diamond 55%). Expires 11:59 PM ET.",
       "sourceUrl": "https://awardwallet.com/news/rove-miles/rove-transfer-bonus",
       "method": "auto",
-      "lastConfirmed": "2026-12-23",
+      "lastConfirmed": "2026-12-24",
       "id": 8
     }
   ],
@@ -484,37 +484,37 @@
     ],
     "bankStatus": {
       "amex": {
-        "checked": "2026-12-23T19:43:47.339456Z",
+        "checked": "2026-12-24T19:42:21.944695Z",
         "ok": true,
         "found": 1,
         "live": 1
       },
       "bilt": {
-        "checked": "2026-12-23T19:43:47.339456Z",
+        "checked": "2026-12-24T19:42:21.944695Z",
         "ok": true,
         "found": 0,
         "live": 0
       },
       "capital-one": {
-        "checked": "2026-12-23T19:43:47.339456Z",
+        "checked": "2026-12-24T19:42:21.944695Z",
         "ok": true,
         "found": 1,
         "live": 1
       },
       "chase": {
-        "checked": "2026-12-23T19:43:47.339456Z",
+        "checked": "2026-12-24T19:42:21.944695Z",
         "ok": true,
         "found": 1,
         "live": 2
       },
       "citi": {
-        "checked": "2026-12-23T19:43:47.339456Z",
+        "checked": "2026-12-24T19:42:21.944695Z",
         "ok": true,
         "found": 0,
         "live": 1
       },
       "rove": {
-        "checked": "2026-12-23T19:43:47.339456Z",
+        "checked": "2026-12-24T19:42:21.944695Z",
         "ok": true,
         "found": 3,
         "live": 3
